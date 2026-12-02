@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:36:10.724Z",
+  "generatedAt": "2026-12-02T05:43:05.230Z",
   "office": {
     "address": "Finlaysoninkuja 21 A",
     "lat": 61.5017294,
@@ -296,7 +296,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-01T22:36:05.563Z",
+      "fetchedAt": "2026-12-02T05:42:51.127Z",
       "status": "ok",
       "distance": {
         "meters": 740,
@@ -541,7 +541,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-01T22:36:05.548Z",
+      "fetchedAt": "2026-12-02T05:42:51.108Z",
       "status": "ok",
       "distance": {
         "meters": 606,
@@ -573,7 +573,7 @@
           "sourceUrl": "https://finlaysonmeetings.fi/wp-content/uploads/2026/07/NETTISIVUT_SALAATTIBUFFET_SYKSY2026-1024x1024.png"
         }
       ],
-      "fetchedAt": "2026-12-01T22:36:06.961Z",
+      "fetchedAt": "2026-12-02T05:42:53.366Z",
       "status": "ok",
       "distance": {
         "meters": 150,
@@ -895,7 +895,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-01T22:36:06.034Z",
+      "fetchedAt": "2026-12-02T05:42:52.037Z",
       "status": "ok",
       "distance": {
         "meters": 326,
@@ -1144,7 +1144,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-01T22:36:06.181Z",
+      "fetchedAt": "2026-12-02T05:42:52.069Z",
       "status": "ok",
       "distance": {
         "meters": 544,
@@ -1164,40 +1164,6 @@
         "lng": 23.7569553
       },
       "days": [
-        {
-          "date": "2026-12-01",
-          "items": [
-            {
-              "name": "MEKSIKOLOUNAS — Juusto Quesadilla (PG) Rapean tortillan välissä tomaattikastiketta, cheddarjuustoa, Pico de Galloa ja Queso Frescoa.",
-              "diets": [],
-              "price": "13,70 €"
-            },
-            {
-              "name": "SAVUJUUSTO-PEKONIBURGER 10 € — (L, PG) Ranskalaiset +2 €, dippi +2 €.",
-              "diets": []
-            },
-            {
-              "name": "LOUNASBURGERIT 12,90 € / tupla — Kana / kasvis (PG)",
-              "diets": [],
-              "price": "15,40 €"
-            },
-            {
-              "name": "LOUNASBURGERIT 13,70 € / tupla — Juusto / pekoni / chili / valkosipuli (PG)",
-              "diets": [],
-              "price": "16,50 €"
-            },
-            {
-              "name": "PARILALOUNAS — Broilerin rintafilee / porsaan lehtipihvi (L, PG) Maustevoi ja grillikasvikset.",
-              "diets": [],
-              "price": "14,90 €"
-            },
-            {
-              "name": "PANCHON POKE — Ylikypsä porsaankylki / paneroitu kana / chevre / lohi (+2,50 €) (L, PG) Salaattisekoitusta, yrttiöljyä, Pico de Galloa, maissiriisiä, kurkkua, marinoitua punasipulia, Chef’s Bbq, nachoja ja ruohosipulia.",
-              "diets": [],
-              "price": "14,50 €"
-            }
-          ]
-        },
         {
           "date": "2026-12-02",
           "items": [
@@ -1301,7 +1267,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-01T22:36:06.414Z",
+      "fetchedAt": "2026-12-02T05:42:51.592Z",
       "status": "ok",
       "distance": {
         "meters": 397,
@@ -2028,7 +1994,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-01T22:36:06.588Z",
+      "fetchedAt": "2026-12-02T05:42:52.459Z",
       "status": "ok",
       "distance": {
         "meters": 404,
@@ -2873,7 +2839,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-01T22:36:06.998Z",
+      "fetchedAt": "2026-12-02T05:42:53.837Z",
       "status": "ok",
       "distance": {
         "meters": 886,
@@ -3781,7 +3747,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-01T22:36:07.191Z",
+      "fetchedAt": "2026-12-02T05:42:53.491Z",
       "status": "ok",
       "distance": {
         "meters": 649,
@@ -4217,7 +4183,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-01T22:36:09.481Z",
+      "fetchedAt": "2026-12-02T05:42:54.477Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -4539,7 +4505,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-01T22:36:08.039Z",
+      "fetchedAt": "2026-12-02T05:42:55.483Z",
       "status": "ok",
       "distance": {
         "meters": 796,
@@ -4786,7 +4752,7 @@
           "note": "Lounaaseen sisältyy salaatti, jälkiruoka ja kahvi/tee sekä 0,33 l juoma (grilliannoksissa vesi). Normaalikokoiset annokset — ei rullaa eikä talon erikoista. Gluteeniton pizza +3 €."
         }
       ],
-      "fetchedAt": "2026-12-01T22:36:08.755Z",
+      "fetchedAt": "2026-12-02T05:42:55.623Z",
       "status": "ok",
       "distance": {
         "meters": 1005,
@@ -5349,7 +5315,7 @@
           "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
         }
       ],
-      "fetchedAt": "2026-12-01T22:36:07.885Z",
+      "fetchedAt": "2026-12-02T05:42:54.580Z",
       "status": "ok",
       "distance": {
         "meters": 900,
@@ -6228,7 +6194,7 @@
           "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
         }
       ],
-      "fetchedAt": "2026-12-01T22:36:08.454Z",
+      "fetchedAt": "2026-12-02T05:42:54.578Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -6525,7 +6491,7 @@
           "note": "Wokit ja salaatit tarjoillaan pöytiin lounashintaan. Tuplaliha +4,50 €."
         }
       ],
-      "fetchedAt": "2026-12-01T22:36:10.292Z",
+      "fetchedAt": "2026-12-02T05:43:05.230Z",
       "status": "ok",
       "distance": {
         "meters": 1116,
@@ -6702,7 +6668,7 @@
           "note": "Sisältää naan-leivän, riisin ja raita-kastikkeen. Lapset alle 10 v 9,00 €."
         }
       ],
-      "fetchedAt": "2026-12-01T22:36:10.723Z",
+      "fetchedAt": "2026-12-02T05:42:57.915Z",
       "status": "ok",
       "distance": {
         "meters": 667,
