@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:23:43.976Z",
+  "generatedAt": "2026-12-10T19:39:52.012Z",
   "office": {
     "address": "Finlaysoninkuja 21 A",
     "lat": 61.5017294,
@@ -202,11 +202,10 @@
               "price": "14,00 €"
             },
             {
-              "name": "Halloumi-punajuuripihviä, halloumia, marinoitua tomaattia, basilika-sitruunacouscousia ja tsatsikia",
+              "name": "Halloumi-punajuuripihviä, vuohenjuustoa, marinoitua tomaattia, basilika-sitruunacouscousia ja tsatsikia",
               "diets": [
                 "VL",
-                "G*",
-                "VEG*"
+                "G*"
               ],
               "category": "Kasvisannos",
               "price": "14,00 €"
@@ -305,7 +304,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-09T23:23:34.136Z",
+      "fetchedAt": "2026-12-10T19:39:46.628Z",
       "status": "ok",
       "distance": {
         "meters": 740,
@@ -582,7 +581,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-09T23:23:33.934Z",
+      "fetchedAt": "2026-12-10T19:39:46.550Z",
       "status": "ok",
       "distance": {
         "meters": 606,
@@ -614,7 +613,7 @@
           "sourceUrl": "https://finlaysonmeetings.fi/wp-content/uploads/2026/07/NETTISIVUT_SALAATTIBUFFET_SYKSY2026-1024x1024.png"
         }
       ],
-      "fetchedAt": "2026-12-09T23:23:35.874Z",
+      "fetchedAt": "2026-12-10T19:39:48.411Z",
       "status": "ok",
       "distance": {
         "meters": 150,
@@ -849,7 +848,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-09T23:23:34.760Z",
+      "fetchedAt": "2026-12-10T19:39:47.363Z",
       "status": "ok",
       "distance": {
         "meters": 544,
@@ -869,40 +868,6 @@
         "lng": 23.7569553
       },
       "days": [
-        {
-          "date": "2026-12-09",
-          "items": [
-            {
-              "name": "MEKSIKOLOUNAS — Wrap Cajun-kanalla (L) Tortillan välissä cajun-maustettua kanaa, chipotlemajoneesia, salaattia, maustekurkkua ja nachomurua.",
-              "diets": [],
-              "price": "13,70 €"
-            },
-            {
-              "name": "SAVUJUUSTO-PEKONIBURGER 10 € — (L, PG) Ranskalaiset +2 €, dippi +2 €.",
-              "diets": []
-            },
-            {
-              "name": "LOUNASBURGERIT 12,90 € / tupla — Kana / kasvis (PG)",
-              "diets": [],
-              "price": "15,40 €"
-            },
-            {
-              "name": "LOUNASBURGERIT 13,70 € / tupla — Juusto / pekoni / chili / valkosipuli (PG)",
-              "diets": [],
-              "price": "16,50 €"
-            },
-            {
-              "name": "PARILALOUNAS — Paneroitu kana / paneroitu porsaan pihvi (L, PG) Grillikasviksia ja aurajuustokastiketta.",
-              "diets": [],
-              "price": "14,90 €"
-            },
-            {
-              "name": "LOUNASSALAATTI — Kana / halloumi / lohi (+2,50 €) (PG) Salaattisekoitusta, yrttiöljyä, Pico de Galloa, kurkkua, marinoitua punasipulia, paahdettuja kurpitsansiemeniä, nachomurua ja Queso Frescoa.",
-              "diets": [],
-              "price": "14,50 €"
-            }
-          ]
-        },
         {
           "date": "2026-12-10",
           "items": [
@@ -972,7 +937,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-09T23:23:35.064Z",
+      "fetchedAt": "2026-12-10T19:39:47.425Z",
       "status": "ok",
       "distance": {
         "meters": 397,
@@ -1507,19 +1472,8 @@
               "category": "Grillistä"
             },
             {
-              "name": "Mustikka-ruisvispipuuroa",
+              "name": "Marjavispipuuroa ja vaniljakermavaahtoa",
               "diets": [
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "1,50 €",
-              "category": "So Sweet"
-            },
-            {
-              "name": "Vaniljakermavaahtoa",
-              "diets": [
-                "G",
                 "L"
               ],
               "price": "1,50 €",
@@ -1654,7 +1608,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-09T23:23:35.252Z",
+      "fetchedAt": "2026-12-10T19:39:48.245Z",
       "status": "ok",
       "distance": {
         "meters": 404,
@@ -4661,7 +4615,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-09T23:23:36.191Z",
+      "fetchedAt": "2026-12-10T19:39:49.086Z",
       "status": "ok",
       "distance": {
         "meters": 886,
@@ -5638,7 +5592,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-09T23:23:36.133Z",
+      "fetchedAt": "2026-12-10T19:39:48.181Z",
       "status": "ok",
       "distance": {
         "meters": 649,
@@ -6350,7 +6304,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-09T23:23:36.322Z",
+      "fetchedAt": "2026-12-10T19:39:49.312Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -6528,9 +6482,10 @@
               ]
             },
             {
-              "name": "Kebabia M, G sekä Pitaleipiä",
+              "name": "Kebabia",
               "diets": [
-                "M"
+                "M",
+                "G"
               ]
             },
             {
@@ -6558,14 +6513,14 @@
               ]
             },
             {
-              "name": "Kasvisruoka: Seitan-kebabia",
+              "name": "Kasvisruoka: Kasvispyöryköitä",
               "diets": [
                 "L",
                 "MU"
               ]
             },
             {
-              "name": "Suklaakakkua ja kermavaahtoa",
+              "name": "Omenainen \"Banoffee\"",
               "diets": [
                 "L",
                 "G"
@@ -6597,31 +6552,35 @@
               ]
             },
             {
-              "name": "Kermaperunoita M, G sekä Yrtti-paahdettua perunaa V,",
+              "name": "Riisiä M, G sekä Yrtti-paahdettua perunaa V,",
               "diets": [
                 "G"
               ]
             },
             {
-              "name": "Kesäkurpitsa-paprika-sipuli paistosta V,",
+              "name": "Punajuri-paistosta V,",
               "diets": [
                 "G"
               ]
             },
             {
-              "name": "Kasvisruoka: BBQ-soijapyöryköitä",
-              "diets": []
+              "name": "Kasvisruoka: BBQ-soijasuikaleita",
+              "diets": [
+                "L",
+                "G"
+              ]
             },
             {
-              "name": "Banoffee",
+              "name": "Suklaakakkua ja kermavaahtoa",
               "diets": [
-                "L"
+                "VL",
+                "G"
               ]
             }
           ]
         }
       ],
-      "fetchedAt": "2026-12-09T23:23:36.453Z",
+      "fetchedAt": "2026-12-10T19:39:49.353Z",
       "status": "ok",
       "distance": {
         "meters": 796,
@@ -6884,7 +6843,7 @@
           "note": "Lounaaseen sisältyy salaatti, jälkiruoka ja kahvi/tee sekä 0,33 l juoma (grilliannoksissa vesi). Normaalikokoiset annokset — ei rullaa eikä talon erikoista. Gluteeniton pizza +3 €."
         }
       ],
-      "fetchedAt": "2026-12-09T23:23:38.074Z",
+      "fetchedAt": "2026-12-10T19:39:50.575Z",
       "status": "ok",
       "distance": {
         "meters": 1005,
@@ -7490,7 +7449,7 @@
           "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
         }
       ],
-      "fetchedAt": "2026-12-09T23:23:36.838Z",
+      "fetchedAt": "2026-12-10T19:39:49.706Z",
       "status": "ok",
       "distance": {
         "meters": 900,
@@ -8435,7 +8394,7 @@
           "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
         }
       ],
-      "fetchedAt": "2026-12-09T23:23:36.691Z",
+      "fetchedAt": "2026-12-10T19:39:49.479Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -8750,7 +8709,7 @@
           "note": "Wokit ja salaatit tarjoillaan pöytiin lounashintaan. Tuplaliha +4,50 €."
         }
       ],
-      "fetchedAt": "2026-12-09T23:23:43.976Z",
+      "fetchedAt": "2026-12-10T19:39:51.166Z",
       "status": "ok",
       "distance": {
         "meters": 1116,
@@ -8939,7 +8898,7 @@
           "note": "Sisältää naan-leivän, riisin ja raita-kastikkeen. Lapset alle 10 v 9,00 €."
         }
       ],
-      "fetchedAt": "2026-12-09T23:23:38.929Z",
+      "fetchedAt": "2026-12-10T19:39:52.011Z",
       "status": "ok",
       "distance": {
         "meters": 667,
