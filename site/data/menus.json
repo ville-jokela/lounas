@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:50:00.782Z",
+  "generatedAt": "2026-12-12T01:27:06.171Z",
   "office": {
     "address": "Finlaysoninkuja 21 A",
     "lat": 61.5017294,
@@ -304,7 +304,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-11T20:49:55.941Z",
+      "fetchedAt": "2026-12-12T01:26:59.041Z",
       "status": "ok",
       "distance": {
         "meters": 740,
@@ -581,7 +581,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-11T20:49:55.842Z",
+      "fetchedAt": "2026-12-12T01:26:59.061Z",
       "status": "ok",
       "distance": {
         "meters": 606,
@@ -613,7 +613,7 @@
           "sourceUrl": "https://finlaysonmeetings.fi/wp-content/uploads/2026/07/NETTISIVUT_SALAATTIBUFFET_SYKSY2026-1024x1024.png"
         }
       ],
-      "fetchedAt": "2026-12-11T20:49:57.771Z",
+      "fetchedAt": "2026-12-12T01:27:00.723Z",
       "status": "ok",
       "distance": {
         "meters": 150,
@@ -848,7 +848,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-11T20:49:56.597Z",
+      "fetchedAt": "2026-12-12T01:26:59.898Z",
       "status": "ok",
       "distance": {
         "meters": 544,
@@ -869,10 +869,17 @@
       },
       "days": [
         {
-          "date": "2026-12-11",
+          "date": "2026-12-14",
           "items": [
             {
-              "name": "MEKSIKOLOUNAS — Bocadillo porsaankyljellä (PG) Rapean leivän päällä salaattia, Salsa Rojaa, Chef’s BBQ -kastiketta, Queso Frescoa ja ruohosipulia.",
+              "name": "COMBO-TARJOUS — Possun lehtipihvi pekoni-sipulikastike, ranskalaisilla ja salaatti. Annos sisältää hanalimun tai pienen hanaoluen (0,25l Karhu)",
+              "diets": [
+                "L"
+              ],
+              "price": "12,90 €"
+            },
+            {
+              "name": "MEKSIKOLOUNAS — Tortillatasku ylikypsällä porsaankyljellä (L) Tortillataskun sisällä salaattia, burgermajoneesia, Chef’s BBQ -kastiketta, Pico de Galloa ja ruohosipulia.",
               "diets": [],
               "price": "13,70 €"
             },
@@ -891,21 +898,184 @@
               "price": "16,50 €"
             },
             {
-              "name": "PARILALOUNAS — Paneroitu kana / paneroitu porsaan pihvi (L, PG) Grillikasviksia ja aurajuustokastiketta.",
+              "name": "PARILALOUNAS — Broilerin rintafilee / porsaan lehtipihvi (L, PG) Kermainen pippurikastike ja grillikasvikset.",
               "diets": [],
               "price": "14,90 €"
             },
             {
-              "name": "LOUNASSALAATTI — Kana / halloumi / lohi (+2,50 €) (PG) Salaattisekoitusta, yrttiöljyä, Pico de Galloa, kurkkua, marinoitua punasipulia, paahdettuja kurpitsansiemeniä, nachomurua ja Queso Frescoa.",
+              "name": "PANCHON POKE — Ylikypsä porsaankylki / paneroitu kana / chevre / lohi (+2,50 €) (L, PG) Salaattisekoitusta, yrttiöljyä, Pico de Galloa, maissiriisiä, kurkkua, marinoitua punasipulia, Chef’s Bbq, nachoja ja ruohosipulia.",
+              "diets": [],
+              "price": "14,50 €"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "items": [
+            {
+              "name": "COMBO-TARJOUS — Possun lehtipihvi pekoni-sipulikastike, ranskalaisilla ja salaatti. Annos sisältää hanalimun tai pienen hanaoluen (0,25l Karhu)",
+              "diets": [
+                "L"
+              ],
+              "price": "12,90 €"
+            },
+            {
+              "name": "MEKSIKOLOUNAS — Aurajuusto-pekoni Quesadilla (L, PG) Rapean tortillan välissä tomaattikastiketta, Pico de Galloa, pekonimurua, Port Salut -juustoa ja aurajuustoa.",
+              "diets": [],
+              "price": "13,70 €"
+            },
+            {
+              "name": "SAVUJUUSTO-PEKONIBURGER 10 € — (L, PG) Ranskalaiset +2 €, dippi +2 €.",
+              "diets": []
+            },
+            {
+              "name": "LOUNASBURGERIT 12,90 € / tupla — Kana / kasvis (PG)",
+              "diets": [],
+              "price": "15,40 €"
+            },
+            {
+              "name": "LOUNASBURGERIT 13,70 € / tupla — Juusto / pekoni / chili / valkosipuli (PG)",
+              "diets": [],
+              "price": "16,50 €"
+            },
+            {
+              "name": "PARILALOUNAS — Broilerin rintafilee / porsaan lehtipihvi (L, PG) Kermainen pippurikastike ja grillikasvikset.",
+              "diets": [],
+              "price": "14,90 €"
+            },
+            {
+              "name": "PANCHON POKE — Ylikypsä porsaankylki / paneroitu kana / chevre / lohi (+2,50 €) (L, PG) Salaattisekoitusta, yrttiöljyä, Pico de Galloa, maissiriisiä, kurkkua, marinoitua punasipulia, Chef’s Bbq, nachoja ja ruohosipulia.",
+              "diets": [],
+              "price": "14,50 €"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "items": [
+            {
+              "name": "COMBO-TARJOUS — Possun lehtipihvi pekoni-sipulikastike, ranskalaisilla ja salaatti. Annos sisältää hanalimun tai pienen hanaoluen (0,25l Karhu)",
+              "diets": [
+                "L"
+              ],
+              "price": "12,90 €"
+            },
+            {
+              "name": "MEKSIKOLOUNAS — Wrap paneroidulla kanalla (L) Tortillan välissä paneroitua kanaa, chipotlemajoneesia, salaattia, maustekurkkua ja nachomurua.",
+              "diets": [],
+              "price": "13,70 €"
+            },
+            {
+              "name": "SAVUJUUSTO-PEKONIBURGER 10 € — (L, PG) Ranskalaiset +2 €, dippi +2 €.",
+              "diets": []
+            },
+            {
+              "name": "LOUNASBURGERIT 12,90 € / tupla — Kana / kasvis (PG)",
+              "diets": [],
+              "price": "15,40 €"
+            },
+            {
+              "name": "LOUNASBURGERIT 13,70 € / tupla — Juusto / pekoni / chili / valkosipuli (PG)",
+              "diets": [],
+              "price": "16,50 €"
+            },
+            {
+              "name": "PARILALOUNAS — Broilerin rintafilee / porsaan lehtipihvi (L, PG) Kermainen pippurikastike ja grillikasvikset.",
+              "diets": [],
+              "price": "14,90 €"
+            },
+            {
+              "name": "PANCHON POKE — Ylikypsä porsaankylki / paneroitu kana / chevre / lohi (+2,50 €) (L, PG) Salaattisekoitusta, yrttiöljyä, Pico de Galloa, maissiriisiä, kurkkua, marinoitua punasipulia, Chef’s Bbq, nachoja ja ruohosipulia.",
+              "diets": [],
+              "price": "14,50 €"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "items": [
+            {
+              "name": "COMBO-TARJOUS — Possun lehtipihvi pekoni-sipulikastike, ranskalaisilla ja salaatti. Annos sisältää hanalimun tai pienen hanaoluen (0,25l Karhu)",
+              "diets": [
+                "L"
+              ],
+              "price": "12,90 €"
+            },
+            {
+              "name": "MEKSIKOLOUNAS — Chili con Carne Burrito (L, PG) Tortillan sisällä maissiriisiä, Pico de Galloa, nachomurua ja lämmintä juustokastiketta. Päällä Fresh Mexican -kastiketta ja Salsa Rojaa.",
+              "diets": [],
+              "price": "13,70 €"
+            },
+            {
+              "name": "SAVUJUUSTO-PEKONIBURGER 10 € — (L, PG) Ranskalaiset +2 €, dippi +2 €.",
+              "diets": []
+            },
+            {
+              "name": "LOUNASBURGERIT 12,90 € / tupla — Kana / kasvis (PG)",
+              "diets": [],
+              "price": "15,40 €"
+            },
+            {
+              "name": "LOUNASBURGERIT 13,70 € / tupla — Juusto / pekoni / chili / valkosipuli (PG)",
+              "diets": [],
+              "price": "16,50 €"
+            },
+            {
+              "name": "PARILALOUNAS — Broilerin rintafilee / porsaan lehtipihvi (L, PG) Kermainen pippurikastike ja grillikasvikset.",
+              "diets": [],
+              "price": "14,90 €"
+            },
+            {
+              "name": "PANCHON POKE — Ylikypsä porsaankylki / paneroitu kana / chevre / lohi (+2,50 €) (L, PG) Salaattisekoitusta, yrttiöljyä, Pico de Galloa, maissiriisiä, kurkkua, marinoitua punasipulia, Chef’s Bbq, nachoja ja ruohosipulia.",
+              "diets": [],
+              "price": "14,50 €"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "items": [
+            {
+              "name": "COMBO-TARJOUS — Possun lehtipihvi pekoni-sipulikastike, ranskalaisilla ja salaatti. Annos sisältää hanalimun tai pienen hanaoluen (0,25l Karhu)",
+              "diets": [
+                "L"
+              ],
+              "price": "12,90 €"
+            },
+            {
+              "name": "MEKSIKOLOUNAS — Bocadillo paneroidulla kanalla (L, PG) Rapean leivän päällä salaattia, Salsa Rojaa, lämmintä juustokastiketta, Pico de Galloa ja ruohosipulia.",
+              "diets": [],
+              "price": "13,70 €"
+            },
+            {
+              "name": "SAVUJUUSTO-PEKONIBURGER 10 € — (L, PG) Ranskalaiset +2 €, dippi +2 €.",
+              "diets": []
+            },
+            {
+              "name": "LOUNASBURGERIT 12,90 € / tupla — Kana / kasvis (PG)",
+              "diets": [],
+              "price": "15,40 €"
+            },
+            {
+              "name": "LOUNASBURGERIT 13,70 € / tupla — Juusto / pekoni / chili / valkosipuli (PG)",
+              "diets": [],
+              "price": "16,50 €"
+            },
+            {
+              "name": "PARILALOUNAS — Broilerin rintafilee / porsaan lehtipihvi (L, PG) Kermainen pippurikastike ja grillikasvikset.",
+              "diets": [],
+              "price": "14,90 €"
+            },
+            {
+              "name": "PANCHON POKE — Ylikypsä porsaankylki / paneroitu kana / chevre / lohi (+2,50 €) (L, PG) Salaattisekoitusta, yrttiöljyä, Pico de Galloa, maissiriisiä, kurkkua, marinoitua punasipulia, Chef’s Bbq, nachoja ja ruohosipulia.",
               "diets": [],
               "price": "14,50 €"
             }
           ]
         }
       ],
-      "fetchedAt": "2026-12-11T01:28:53.202Z",
-      "status": "stale",
-      "error": "Lounaslohkoja ei löytynyt sivulta",
+      "fetchedAt": "2026-12-12T01:26:59.375Z",
+      "status": "ok",
       "distance": {
         "meters": 397,
         "minutes": 5,
@@ -2499,7 +2669,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-11T20:49:56.984Z",
+      "fetchedAt": "2026-12-12T01:27:00.254Z",
       "status": "ok",
       "distance": {
         "meters": 404,
@@ -5506,7 +5676,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-11T20:49:57.729Z",
+      "fetchedAt": "2026-12-12T01:27:00.584Z",
       "status": "ok",
       "distance": {
         "meters": 886,
@@ -6483,7 +6653,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-11T20:49:58.067Z",
+      "fetchedAt": "2026-12-12T01:27:00.747Z",
       "status": "ok",
       "distance": {
         "meters": 649,
@@ -7195,7 +7365,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-11T20:49:57.951Z",
+      "fetchedAt": "2026-12-12T01:27:01.189Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -7471,7 +7641,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-11T20:49:58.693Z",
+      "fetchedAt": "2026-12-12T01:27:01.469Z",
       "status": "ok",
       "distance": {
         "meters": 796,
@@ -7750,7 +7920,7 @@
           "note": "Lounaaseen sisältyy salaatti, jälkiruoka ja kahvi/tee sekä 0,33 l juoma (grilliannoksissa vesi). Normaalikokoiset annokset — ei rullaa eikä talon erikoista. Gluteeniton pizza +3 €."
         }
       ],
-      "fetchedAt": "2026-12-11T20:49:59.674Z",
+      "fetchedAt": "2026-12-12T01:27:01.763Z",
       "status": "ok",
       "distance": {
         "meters": 1005,
@@ -8398,7 +8568,7 @@
           "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
         }
       ],
-      "fetchedAt": "2026-12-11T20:49:58.535Z",
+      "fetchedAt": "2026-12-12T01:27:01.360Z",
       "status": "ok",
       "distance": {
         "meters": 900,
@@ -9409,7 +9579,7 @@
           "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
         }
       ],
-      "fetchedAt": "2026-12-11T20:49:58.202Z",
+      "fetchedAt": "2026-12-12T01:27:01.323Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -9742,7 +9912,7 @@
           "note": "Wokit ja salaatit tarjoillaan pöytiin lounashintaan. Tuplaliha +4,50 €."
         }
       ],
-      "fetchedAt": "2026-12-11T20:50:00.405Z",
+      "fetchedAt": "2026-12-12T01:27:06.171Z",
       "status": "ok",
       "distance": {
         "meters": 1116,
@@ -9943,7 +10113,7 @@
           "note": "Sisältää naan-leivän, riisin ja raita-kastikkeen. Lapset alle 10 v 9,00 €."
         }
       ],
-      "fetchedAt": "2026-12-11T20:50:00.781Z",
+      "fetchedAt": "2026-12-12T01:27:03.476Z",
       "status": "ok",
       "distance": {
         "meters": 667,
