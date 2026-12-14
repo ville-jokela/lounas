@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:27:06.171Z",
+  "generatedAt": "2026-12-14T20:50:34.377Z",
   "office": {
     "address": "Finlaysoninkuja 21 A",
     "lat": 61.5017294,
@@ -19,28 +19,30 @@
       },
       "days": [
         {
-          "date": "2026-12-07",
+          "date": "2026-12-14",
           "items": [
             {
-              "name": "Metsästäjän pihvi, metsäsienikastiketta, haudutettua sipulia ja pekonia, puolukkaa, marinoitua kaalia ja perunapyreetä",
+              "name": "Broilerin rintafileetä inkivääri-appelsiinikastikkeessa, seesamiriisiä ja valkosipuli-chilijogurttia",
               "diets": [
-                "L"
+                "L",
+                "G"
               ],
               "category": "Lämmin ruoka",
               "price": "14,00 €"
             },
             {
-              "name": "Tuorejuustotäytteinen pinaattipihvi, kvinoaa ja appelsiinia, tuoreita yrttejä ja raikasta sitrus-ruohosipulihapankermaa",
+              "name": "Mausteiset kasvispihvit, sitruuna-yrttibulguria, marinoitua kurkkua ja limehapankermaa",
               "diets": [
                 "L",
-                "G"
+                "G*"
               ],
               "category": "Kasvisannos",
               "price": "14,00 €"
             },
             {
-              "name": "Timjami-hunajalla glaseerattu brie-juustosalaatti, paahdettuja pähkinöitä, kurpitsaa, balsamicoa sekä yrtti-valkosipulileipää",
+              "name": "Karamellipossusalaatti, marinoitua kurkkua ja retikkaa, mango-ananassalsaa, gochujang-majoneesia ja paahdettua maapähkinää",
               "diets": [
+                "L",
                 "G*"
               ],
               "category": "Salaatti",
@@ -74,38 +76,35 @@
           ]
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-15",
           "items": [
             {
-              "name": "Mozzarellalla ja pestolla gratinoitua broilerinrintaa, sitruunankuorella maustettua paahdettua perunaa ja tummaa rosmariinikastiketta",
+              "name": "Chorizopastaa basilika-tomaattikastikkeessa, aurinkokuivattua tomaattia ja paahdettua paprikaa, parmesaania ja rucolaa",
               "diets": [
-                "VL",
-                "G"
+                "L"
               ],
               "category": "Lämmin ruoka",
               "price": "14,00 €"
             },
             {
-              "name": "Currylla maustettuja kukkakaalipyöryköitä, curry-kookoskastiketta, paahdettua leipää ja mausteista riisiä",
+              "name": "Halloumi-kasvispihvi, yrttipaahdettua perunaa, mintulla ja basilikalla maustettua kaalisalaattia sekä tsatsikia",
               "diets": [
-                "L",
-                "G*",
-                "VEG"
+                "VL",
+                "G"
               ],
               "category": "Kasvisannos",
               "price": "14,00 €"
             },
             {
-              "name": "BBQ-härkäsalaatti, ranch-coleslawia, friteetattua perunaa, sipulirenkaita, maissia ja aiolia",
+              "name": "Hedelmäinen halloumisalaatti, paahdettua pähkinää ja mantelia, basilikaöljyä, aiolia ja valkosipulileipää",
               "diets": [
-                "L",
                 "G*"
               ],
               "category": "Salaatti",
               "price": "14,00 €"
             },
             {
-              "name": "Pihvi 150g kotimaisesta naudan ulkofileestä, mojo-rojo perunaa ja paahdettua valkosipulikastiketta",
+              "name": "Pihvi 150g kotimaisesta naudan ulkofileestä, yrttipaahdettua perunaa, aiolia ja tummaa valkosipulikastiketta",
               "diets": [
                 "L",
                 "G"
@@ -132,10 +131,10 @@
           ]
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-16",
           "items": [
             {
-              "name": "Burgundinpataa punaviinissä haudutetusta naudanfileestä, pekonia, herkkusieniä, sipulia ja yrttistä riisiä",
+              "name": "Chilissä ja valkosipulissa haudutettua naudanfileepataa, yrttiriisiä, karamellisoitua sipulia ja hapankermaa (sis. kalakastiketta))",
               "diets": [
                 "L",
                 "G"
@@ -144,17 +143,16 @@
               "price": "14,00 €"
             },
             {
-              "name": "Meksikolaista kasvispihviä, tomaatti-sipulisalaattia ja avokadoa, mausteisia paholaisen perunoita ja limeaiolia",
+              "name": "Paahdettua vuohenjuustoa, kevyesti savustettua punajuurta, rucolaa, paahdettua kurpitsansiementä ja timjamikastiketta",
               "diets": [
-                "L",
-                "G",
-                "VEG*"
+                "VL",
+                "G"
               ],
               "category": "Kasvisannos",
               "price": "14,00 €"
             },
             {
-              "name": "Feta-falafel salaatti, pestoa ja pastaa, grillattua paprikaa, marinoitua latva-artisokkaa, basilikakastiketta ja valkosipulileipää",
+              "name": "Jamaikalainen kanasalaatti, paahdettua bataattia, marinoitua ananasta ja melonia sekä inkivääri-kookoskastiketta",
               "diets": [
                 "L",
                 "G*"
@@ -163,7 +161,7 @@
               "price": "14,00 €"
             },
             {
-              "name": "Pihvi 150g kotimaisesta naudan ulkofileestä, ranskalaisia, lime-aiolia ja tummaa chili-paprikakastiketta",
+              "name": "Pihvi 150g kotimaisesta naudan ulkofileestä, tsatsikilla täytetty uuniperuna, kapris-oliivivoisulaa ja tummaa rosmariinikastiketta",
               "diets": [
                 "L",
                 "G"
@@ -190,10 +188,10 @@
           ]
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-17",
           "items": [
             {
-              "name": "Uunissa paahdettua lohta, tillikermaan muhennettua perunaa ja sahrami-hummerikastiketta",
+              "name": "Uunissa paahdettua lohta, ruohosipuli-sitruunaperunapyreetä, fenkoli-kurkkusalaattia ja suolasitruuna-simpukkakastiketta",
               "diets": [
                 "L",
                 "G"
@@ -202,16 +200,16 @@
               "price": "14,00 €"
             },
             {
-              "name": "Halloumi-punajuuripihviä, vuohenjuustoa, marinoitua tomaattia, basilika-sitruunacouscousia ja tsatsikia",
+              "name": "Lempeän mausteinen kurpitsakeitto, paahdettua kikhernettä ja kurpitsansiementä, inkivääri-chili hapankermaa, ruohosipulia ja mozzarellatoast",
               "diets": [
-                "VL",
+                "L",
                 "G*"
               ],
               "category": "Kasvisannos",
               "price": "14,00 €"
             },
             {
-              "name": "Kreikkalainen kanagyrossalaatti, marinoitua oliivia, tsatsikia, valkosipulikrutonkia, sitruunaa ja punaviinivinegrettiä",
+              "name": "Tacosalaatti naudan fileestä, tomaattisalsaa, marinoituja papuja, paahdettua paprikaa ja lime-valkosipulikastiketta",
               "diets": [
                 "L",
                 "G*"
@@ -247,28 +245,27 @@
           ]
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-18",
           "items": [
             {
-              "name": "Rapeaa kanaleikettä, cheddar-jalapenokermaperunaa, marinoituja kasviksia ja tummaa paprikakastiketta",
+              "name": "Grillipihvi porsaanulkofileestä, valkosipuli-persiljaranskalaisia, valkosipulivoita ja tummaa viherpippurikastiketta",
               "diets": [
-                "L",
-                "G*"
+                "L"
               ],
               "category": "Lämmin ruoka",
               "price": "14,00 €"
             },
             {
-              "name": "Maa-artisokkakeittoa, paahdettua maa-artisokkaa ja pähkinää, ruohosipuliöljyä ja paahdettua valkosipulileipää",
+              "name": "Aasilaista teriyakitofua, pannulla paistettua kasvisriisiä, appelsiini-seesamikastiketta ja aasialaista kaalisalaattia",
               "diets": [
                 "L",
-                "G*"
+                "VEG*"
               ],
               "category": "Kasvisannos",
               "price": "14,00 €"
             },
             {
-              "name": "Savulohisalaatti, kananmunaa, pikkelöityä kurkkua, grillattua perunaa ja hernettä, sekä lime-tillikastiketta",
+              "name": "Lohisalaatti caesarkastikkeella, krutonkia ja parmesaania",
               "diets": [
                 "L",
                 "G*"
@@ -277,7 +274,7 @@
               "price": "14,00 €"
             },
             {
-              "name": "Pihvi 150g kotimaisesta naudan ulkofileestä, röstiperunaa, aiolia ja tummaa rosmariinikastiketta",
+              "name": "Pihvi 150g kotimaisesta naudan ulkofileestä, valkosipuli-persiljaranskalaisia, gorgonzolavoita ja yrttistä perunakakkua",
               "diets": [
                 "L",
                 "G"
@@ -304,7 +301,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-12T01:26:59.041Z",
+      "fetchedAt": "2026-12-14T20:50:24.957Z",
       "status": "ok",
       "distance": {
         "meters": 740,
@@ -325,52 +322,59 @@
       },
       "days": [
         {
-          "date": "2026-12-07",
+          "date": "2026-12-14",
           "items": [
             {
-              "name": "Borssikeittoa ja smetanaa",
+              "name": "Jouluinen alkuruokapöytä",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Lihapullat pippurikastikkeessa",
+              "name": "Samettista juuressosekeittoa",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Tapolan mustaamakkaraa ja puolukkahilloa",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "name": "Pottumuusi",
+              "name": "Karjalanpaistia ja puolukkahilloa",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Bataatti- fetavuoka",
+              "name": "Kermaperunaa",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Uunijuureksia",
+              "name": "Possun mureaa ulkofilettä makeassa sinappikermakastikkeessa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Porkkanalaatikkoa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Rosmariini- uunijuureksia",
               "diets": [
                 "M",
-                "G",
-                "Veg"
+                "G"
               ]
             },
             {
-              "name": "Omena- kanelirahka",
+              "name": "Sekahedelmäkeittoa ja kanelikermavaahto",
               "diets": [
                 "L",
                 "G"
@@ -379,38 +383,52 @@
           ]
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-15",
           "items": [
             {
-              "name": "Tryffelillä maustettu herkkusienikeitto",
+              "name": "Jouluinen alkuruokapöytä",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Kreikkalainen stifado possupata",
-              "diets": [
-                "M",
-                "G"
-              ]
-            },
-            {
-              "name": "Sitruuna- oreganoperunaa",
+              "name": "Kukkakaali- omenakeittoa",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Igorin kanaa",
+              "name": "Ylikypsää kassleria hunaja sinappikastikkeessa",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Riisiä",
+              "name": "Perunamuusia",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Lanttulaatikkoa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Paahdettua kanan sisäfilettä tumma paprikakastike",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Paahdettua punajuurta",
               "diets": [
                 "M",
                 "G",
@@ -418,13 +436,127 @@
               ]
             },
             {
-              "name": "Oliivipastaa, paahdettua paprikaa ja persiljaa",
+              "name": "Piparirahka",
+              "diets": [
+                "L"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "items": [
+            {
+              "name": "Jouluinen alkuruokapöytä",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Metsäsienikeittoa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Mallaspossupata",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Paahdettua perunaa",
+              "diets": [
+                "M",
+                "G",
+                "Veg"
+              ]
+            },
+            {
+              "name": "Uunilohta ja hummeri hollandaise kastiketta",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Rosmariini- hunajajuurekset",
+              "diets": [
+                "M",
+                "G"
+              ]
+            },
+            {
+              "name": "Imelletty perunalaatikko",
               "diets": [
                 "L"
               ]
             },
             {
-              "name": "Suklaakiisseli",
+              "name": "Joulutorttuja ja piparkakkuja",
+              "diets": [
+                "L"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "items": [
+            {
+              "name": "Jouluinen alkuruokapöytä",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Punajuurikeittoa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Paahdettua puna-ahventa, kananmunakastiketta ja tilliä",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Perunamuusia",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Maksalaatikkoa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Lihapullat makeassa sinappikermakastikkeessa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Punajuuri- aurajuustovuoka",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Kardemumma- suklaamoussea",
               "diets": [
                 "L",
                 "G"
@@ -433,37 +565,52 @@
           ]
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-18",
           "items": [
             {
-              "name": "Tomaattikeittoa",
+              "name": "Jouluinen alkuruokapöytä",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Jauhelihalasagnea, punaista pestoa ja machegojuustoa",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "name": "Makkarakastike",
+              "name": "Lohikeittoa",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Pottumuusi",
+              "name": "Paahdettu kanan reisileikettä ja tumma glögikastike",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Kookos- kasviscurry kikherneillä ja riisi",
+              "name": "Valkosipuli kermaperunaa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Ylikypsää porsaan ulkofilettä ja tumma luumukastike",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Bataattilaatikkoa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Rakuunaporkkanaa",
               "diets": [
                 "M",
                 "G",
@@ -471,108 +618,7 @@
               ]
             },
             {
-              "name": "Marjakiisseli",
-              "diets": [
-                "M",
-                "G"
-              ]
-            }
-          ]
-        },
-        {
-          "date": "2026-12-10",
-          "items": [
-            {
-              "name": "Hernekeittoa",
-              "diets": [
-                "M",
-                "G"
-              ]
-            },
-            {
-              "name": "Tempurapaneroitu kalaleike ja remoulade kastike",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "name": "Ranskalaisia",
-              "diets": [
-                "M",
-                "G",
-                "Veg"
-              ]
-            },
-            {
-              "name": "Hunajakanaa pekonilla",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Yrttiriisi",
-              "diets": [
-                "M",
-                "G",
-                "Veg"
-              ]
-            },
-            {
-              "name": "Punajuurigratiinia",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Pannukakkua, hilloa ja kermavaahtoa",
-              "diets": [
-                "L"
-              ]
-            }
-          ]
-        },
-        {
-          "date": "2026-12-11",
-          "items": [
-            {
-              "name": "Lapinukon riistakeitto",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Uunimakkaraa ja currymajoneesia",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Paahdettua yrttiperunaa",
-              "diets": [
-                "M",
-                "G",
-                "Veg"
-              ]
-            },
-            {
-              "name": "Kebabkiusaus ja valkosipulikermaviili",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Pinaattiletut ja puolukkahilloa",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "name": "Rusinakeittoa ja kermavaahtoa",
+              "name": "Riisipuuroa ja rusinakeittoa",
               "diets": [
                 "L",
                 "G"
@@ -581,7 +627,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-12T01:26:59.061Z",
+      "fetchedAt": "2026-12-14T20:50:24.954Z",
       "status": "ok",
       "distance": {
         "meters": 606,
@@ -613,7 +659,7 @@
           "sourceUrl": "https://finlaysonmeetings.fi/wp-content/uploads/2026/07/NETTISIVUT_SALAATTIBUFFET_SYKSY2026-1024x1024.png"
         }
       ],
-      "fetchedAt": "2026-12-12T01:27:00.723Z",
+      "fetchedAt": "2026-12-14T20:50:27.204Z",
       "status": "ok",
       "distance": {
         "meters": 150,
@@ -655,136 +701,17 @@
       },
       "days": [
         {
-          "date": "2026-12-07",
+          "date": "2026-12-14",
           "items": [
             {
-              "name": "Kasvisborssikeitto",
-              "diets": [
-                "VEG",
-                "EG"
-              ]
-            },
-            {
-              "name": "Spagetti Bolognese",
-              "diets": [
-                "M"
-              ]
-            },
-            {
-              "name": "Kasvisbolognese",
-              "diets": [
-                "VEG"
-              ],
-              "category": "Kasvisruoka"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-08",
-          "items": [
-            {
-              "name": "Bataatti-basilikakeitto",
+              "name": "Parsakaali-juustokeitto",
               "diets": [
                 "L",
                 "EG"
               ]
             },
             {
-              "name": "Nyhtöpossua, aioli",
-              "diets": [
-                "M",
-                "EG"
-              ]
-            },
-            {
-              "name": "Paahtoperunat",
-              "diets": [
-                "M",
-                "EG"
-              ]
-            },
-            {
-              "name": "Nyhtökauraa BBQ, aioli",
-              "diets": [
-                "VEG",
-                "EG"
-              ],
-              "category": "Kasvisruoka"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-09",
-          "items": [
-            {
-              "name": "Lihakeitto",
-              "diets": [
-                "M",
-                "EG"
-              ]
-            },
-            {
-              "name": "Voikanaa intialaisittain",
-              "diets": [
-                "L",
-                "EG"
-              ]
-            },
-            {
-              "name": "Riisi",
-              "diets": [
-                "VEG",
-                "EG"
-              ]
-            },
-            {
-              "name": "Voipapuja ja pinaattia intialaisittain",
-              "diets": [
-                "VEG",
-                "EG"
-              ],
-              "category": "Kasvisruoka"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-10",
-          "items": [
-            {
-              "name": "Valssin perinteinen joululounas!",
-              "diets": []
-            },
-            {
-              "name": "(ei keittolounasta)",
-              "diets": []
-            }
-          ]
-        },
-        {
-          "date": "2026-12-11",
-          "items": [
-            {
-              "name": "Valssin perinteinen joululounas!",
-              "diets": []
-            },
-            {
-              "name": "(ei keittolounasta)",
-              "diets": []
-            }
-          ]
-        },
-        {
-          "date": "2026-12-12",
-          "items": [
-            {
-              "name": "Kermainen maa-artisokkakeitto",
-              "diets": [
-                "L",
-                "EG"
-              ]
-            },
-            {
-              "name": "Metsästäjän pata",
+              "name": "Riistakäristys, puolukkaa",
               "diets": [
                 "M",
                 "EG"
@@ -798,57 +725,228 @@
               ]
             },
             {
-              "name": "Sienestäjän kasvispata",
+              "name": "Juureskäristys ja seitania",
               "diets": [
-                "VEG",
-                "EG"
+                "VEG"
               ],
               "category": "Kasvisruoka"
-            },
-            {
-              "name": "Omenapiirakka, vaniljakastike",
-              "diets": [
-                "L"
-              ],
-              "category": "Jälkiruoka"
             }
           ]
         },
         {
-          "date": "2026-12-13",
+          "date": "2026-12-15",
           "items": [
             {
-              "name": "Punainen ankkakeitto",
+              "name": "Lammas-kaalikeitto",
               "diets": [
                 "M",
                 "EG"
               ]
             },
             {
-              "name": "Fish´n chips (friteerattua kuhaa ja ranskalaisia), aioli",
+              "name": "Kirjolohikiusaus",
               "diets": [
-                "M"
+                "L",
+                "EG"
               ]
             },
             {
-              "name": "Vegesiipiä, palsternakkaa ja limehollandaise",
+              "name": "Tofu-kasviskiusaus",
               "diets": [
-                "L"
+                "L",
+                "EG"
+              ],
+              "category": "Kasvisruoka"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-16",
+          "items": [
+            {
+              "name": "Jauhelihakeitto",
+              "diets": [
+                "M",
+                "EG"
+              ]
+            },
+            {
+              "name": "Kanan sisäfilettä tikka masala",
+              "diets": [
+                "L",
+                "EG"
+              ]
+            },
+            {
+              "name": "Riisi",
+              "diets": [
+                "VEG",
+                "EG"
+              ]
+            },
+            {
+              "name": "Kasviksia ja leipäjuustoa tikka masala",
+              "diets": [
+                "L",
+                "EG"
+              ],
+              "category": "Kasvisruoka"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "items": [
+            {
+              "name": "Kukkakaali-hummuskeitto",
+              "diets": [
+                "L",
+                "EG"
+              ]
+            },
+            {
+              "name": "Porsaan kassler, tomaatti-tuorejuustokastike",
+              "diets": [
+                "L",
+                "EG"
+              ]
+            },
+            {
+              "name": "Lohkoperunat",
+              "diets": [
+                "VEG",
+                "EG"
+              ]
+            },
+            {
+              "name": "Härkäpapua ja kasviksia, tomaatti-tuorejuustokastike",
+              "diets": [
+                "L",
+                "EG"
+              ],
+              "category": "Kasvisruoka"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "items": [
+            {
+              "name": "Savulohikeitto",
+              "diets": [
+                "L",
+                "EG"
+              ]
+            },
+            {
+              "name": "Pippurihärkää",
+              "diets": [
+                "L",
+                "EG"
+              ]
+            },
+            {
+              "name": "Paahtoperunat",
+              "diets": [
+                "VEG",
+                "EG"
+              ]
+            },
+            {
+              "name": "Falafel-tikut, pippurikastike",
+              "diets": [
+                "L",
+                "EG"
+              ],
+              "category": "Kasvisruoka"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-19",
+          "items": [
+            {
+              "name": "Kana-cheddarjuustokeitto",
+              "diets": [
+                "L",
+                "EG"
+              ]
+            },
+            {
+              "name": "Häränrintaa, punaviinikastike ja piparjuurimajoneesi",
+              "diets": [
+                "L",
+                "EG"
+              ]
+            },
+            {
+              "name": "Valkosipuliperunat",
+              "diets": [
+                "L",
+                "EG"
+              ]
+            },
+            {
+              "name": "Tofu-juurespihvit, punaviinikastike ja piparjuurimajoneesi",
+              "diets": [
+                "L",
+                "EG"
               ],
               "category": "Kasvisruoka"
             },
             {
-              "name": "Marinoitu hedelmäsalaatti",
+              "name": "Hedelmärahka",
+              "diets": [
+                "L",
+                "EG"
+              ],
+              "category": "Jälkiruoka"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "items": [
+            {
+              "name": "Tuoremakkarakeitto, hapankaalia ja valkosipulimajoneesi",
+              "diets": [
+                "M",
+                "EG"
+              ]
+            },
+            {
+              "name": "Tapenade-kuorrutettu kirjolohi",
+              "diets": [
+                "L",
+                "EG"
+              ]
+            },
+            {
+              "name": "Paahtoperunat",
               "diets": [
                 "VEG",
                 "EG"
+              ]
+            },
+            {
+              "name": "Paahdettua bataattia ja sienitapenade",
+              "diets": [
+                "L",
+                "EG"
+              ],
+              "category": "Kasvisruoka"
+            },
+            {
+              "name": "Marjapiirakka",
+              "diets": [
+                "L"
               ],
               "category": "Jälkiruoka"
             }
           ]
         }
       ],
-      "fetchedAt": "2026-12-12T01:26:59.898Z",
+      "fetchedAt": "2026-12-14T20:50:25.960Z",
       "status": "ok",
       "distance": {
         "meters": 544,
@@ -1074,7 +1172,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-12T01:26:59.375Z",
+      "fetchedAt": "2026-12-14T20:50:25.442Z",
       "status": "ok",
       "distance": {
         "meters": 397,
@@ -1094,654 +1192,6 @@
         "lng": 23.7588359
       },
       "days": [
-        {
-          "date": "2026-12-07",
-          "items": [
-            {
-              "name": "Kotijuustoa pinaattikastikkeessa - Palak Paneer (Pyydettäessä vegaaninen tofukastike)",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Basmatiriisiä",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Broileria tomaattikastikkeessa - Murg Makhani",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Herkuttelijan nautapataa",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Keitettyjä perunoita",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Paahdettua paprikaa, punasipulia ja munakoisoa",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Paahdettua halloumijuustoa",
-              "diets": [
-                "G"
-              ],
-              "price": "14,00 €",
-              "category": "So Fresh"
-            },
-            {
-              "name": "Aasialaisittain marinoitua nyhtökauraa",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Fresh"
-            },
-            {
-              "name": "Bao bun, teriyakipossua, kimchiä ja limemajoneesia",
-              "diets": [
-                "L"
-              ],
-              "price": "14,00 €",
-              "category": "Grillistä"
-            },
-            {
-              "name": "Korealaisia kurkkuja",
-              "diets": [
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "Grillistä"
-            },
-            {
-              "name": "Valkosuklaavaahtoa",
-              "diets": [
-                "G"
-              ],
-              "price": "1,50 €",
-              "category": "So Sweet"
-            },
-            {
-              "name": "Herkkusienikeittoa",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "10,00 €",
-              "category": "KAHVILASTA - So Warm"
-            },
-            {
-              "name": "Päivän pinsa",
-              "diets": [],
-              "price": "5,90 € / 11,90 €",
-              "category": "KAHVILASTA - Päivän pinsa"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-08",
-          "items": [
-            {
-              "name": "Meidän keittiön porkkana-lehtikaalipihvejä",
-              "diets": [
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Salsa verde",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Riisiä ja kotimaista kauraa",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Sitruunaista rapeaa kalaa",
-              "diets": [
-                "L",
-                "M"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Tillikermaviiliä",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Tapolan mustaamakkaraa",
-              "diets": [
-                "L",
-                "M"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Hillottua puolukkaa",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Perunamuusia",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Paahdettua porkkanaa, paprikaa ja ruusukaalia",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Chili-seesam Gold&Green®-suikaleet",
-              "diets": [
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Fresh"
-            },
-            {
-              "name": "Seesammaustettua kirjolohta",
-              "diets": [
-                "G",
-                "L",
-                "M"
-              ],
-              "price": "14,00 €",
-              "category": "So Fresh"
-            },
-            {
-              "name": "Bao bun, teriyakipossua, kimchiä ja limemajoneesia",
-              "diets": [
-                "L"
-              ],
-              "price": "14,00 €",
-              "category": "Grillistä"
-            },
-            {
-              "name": "Korealaisia kurkkuja",
-              "diets": [
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "Grillistä"
-            },
-            {
-              "name": "Vadelmapiirakkaa",
-              "diets": [
-                "L",
-                "M"
-              ],
-              "price": "1,50 €",
-              "category": "So Sweet"
-            },
-            {
-              "name": "Vaniljakastiketta",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "1,50 €",
-              "category": "So Sweet"
-            },
-            {
-              "name": "Bataattikeittoa",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "10,00 €",
-              "category": "KAHVILASTA - So Warm"
-            },
-            {
-              "name": "Päivän pinsa",
-              "diets": [],
-              "price": "5,90 € / 11,90 €",
-              "category": "KAHVILASTA - Päivän pinsa"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-09",
-          "items": [
-            {
-              "name": "Vöner-kookoscurrya ja korianteria",
-              "diets": [
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Riisiä",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Grillattua sitruunabroileria",
-              "diets": [
-                "G",
-                "L",
-                "M"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Persiljamajoneesia",
-              "diets": [
-                "G",
-                "L",
-                "M"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Jauhelihapihvejä sipulikastikkeessa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Keitettyjä perunoita",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Paahdettua bataattia",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Persija-valkosipulimarinoitua härkistä",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Fresh"
-            },
-            {
-              "name": "Dijonmarinoitua paahtopaistia",
-              "diets": [
-                "G",
-                "L",
-                "M"
-              ],
-              "price": "14,00 €",
-              "category": "So Fresh"
-            },
-            {
-              "name": "Bao bun, teriyakipossua, kimchiä ja limemajoneesia",
-              "diets": [
-                "L"
-              ],
-              "price": "14,00 €",
-              "category": "Grillistä"
-            },
-            {
-              "name": "Korealaisia kurkkuja",
-              "diets": [
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "Grillistä"
-            },
-            {
-              "name": "Lakritsirahkaa",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "1,50 €",
-              "category": "So Sweet"
-            },
-            {
-              "name": "Linssi-kookoskeittoa",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "10,00 €",
-              "category": "KAHVILASTA - So Warm"
-            },
-            {
-              "name": "Päivän pinsa",
-              "diets": [],
-              "price": "5,90 € / 11,90 €",
-              "category": "KAHVILASTA - Päivän pinsa"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-10",
-          "items": [
-            {
-              "name": "Paahdettua tofua, vegaanista Ndujaa ja rigatonipastaa",
-              "diets": [
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Uunipaistettua puna-ahventa ja piparjuurivoita",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Jauhelihakastiketta",
-              "diets": [
-                "L",
-                "M"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Perunamuusia",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Paahdettua punajuurta",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Persija-valkosipulimarinoitua härkistä",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Fresh"
-            },
-            {
-              "name": "Viinitarhurinjuustoa",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "14,00 €",
-              "category": "So Fresh"
-            },
-            {
-              "name": "Vuohenjuusto-punajuuririsottoa ja tuoretta pinaattia",
-              "diets": [
-                "VL"
-              ],
-              "price": "14,00 €",
-              "category": "Grillistä"
-            },
-            {
-              "name": "Marjavispipuuroa ja vaniljakermavaahtoa",
-              "diets": [
-                "L"
-              ],
-              "price": "1,50 €",
-              "category": "So Sweet"
-            },
-            {
-              "name": "Mustajuurisosekeittoa",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "10,00 €",
-              "category": "KAHVILASTA - So Warm"
-            },
-            {
-              "name": "Päivän pinsa",
-              "diets": [],
-              "price": "5,90 € / 11,90 €",
-              "category": "KAHVILASTA - Päivän pinsa"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-11",
-          "items": [
-            {
-              "name": "Vegeburgeri ja vegaanista \"ricottaa\"",
-              "diets": [
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Briossi BRG Beef",
-              "diets": [
-                "L"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Artesaanimakkaraa, bratwurstia ja hapankaalia",
-              "diets": [
-                "G",
-                "L",
-                "M"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Paahdettuja lohkoperunoita",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Paahdettua porkkanaa",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Good"
-            },
-            {
-              "name": "Marinoitua tofua",
-              "diets": [
-                "G",
-                "L",
-                "M",
-                "VEG"
-              ],
-              "price": "14,00 €",
-              "category": "So Fresh"
-            },
-            {
-              "name": "Tulinen tonnikalatahna",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "14,00 €",
-              "category": "So Fresh"
-            },
-            {
-              "name": "Vuohenjuusto-punajuuririsottoa ja tuoretta pinaattia",
-              "diets": [
-                "VL"
-              ],
-              "price": "14,00 €",
-              "category": "Grillistä"
-            },
-            {
-              "name": "Pannacottaa ja karpalohilloketta",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "1,50 €",
-              "category": "So Sweet"
-            },
-            {
-              "name": "Punajuurisosekeittoa",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "10,00 €",
-              "category": "KAHVILASTA - So Warm"
-            },
-            {
-              "name": "Päivän pinsa",
-              "diets": [],
-              "price": "5,90 € / 11,90 €",
-              "category": "KAHVILASTA - Päivän pinsa"
-            }
-          ]
-        },
         {
           "date": "2026-12-14",
           "items": [
@@ -1819,7 +1269,7 @@
               "category": "So Good"
             },
             {
-              "name": "Satokauden kasviksia",
+              "name": "Paahdettua bataattia",
               "diets": [
                 "G",
                 "L",
@@ -1830,21 +1280,21 @@
               "category": "So Good"
             },
             {
-              "name": "Manchegojuustoa",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "14,00 €",
-              "category": "So Fresh"
-            },
-            {
               "name": "Lime-inkivääripaahdettua tofua",
               "diets": [
                 "G",
                 "L",
                 "M",
                 "VEG"
+              ],
+              "price": "14,00 €",
+              "category": "So Fresh"
+            },
+            {
+              "name": "Manchegojuustoa",
+              "diets": [
+                "G",
+                "L"
               ],
               "price": "14,00 €",
               "category": "So Fresh"
@@ -2669,7 +2119,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-12T01:27:00.254Z",
+      "fetchedAt": "2026-12-14T20:50:25.974Z",
       "status": "ok",
       "distance": {
         "meters": 404,
@@ -2689,1466 +2139,6 @@
         "lng": 23.7645474
       },
       "days": [
-        {
-          "date": "2026-12-07",
-          "items": [
-            {
-              "name": "Kermainen lohikeitto (Tarjolla kahvilassa klo 11-15) — Keittolounas sisältää Puisto kahvilan perinteisen kermaisen lohikeiton lisäksi Puiston leipureiden aamulla leipomaa leipää ja raikkaita salaatteja kahvilan salaattipöydästä!",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "13,50 €"
-            },
-            {
-              "name": "Joululounas — *** Puiston falafelit, punajuurihummusta ja granaattiomenaa VEG Vihersalaattia ja glögivinegrettiä VEG *** *** Punakaali-appelsiinisalaatti VEG,G Hölskykurkkua VEG,G *** Seitankinkkua VEG, luumu-aprikoosichutney VEG *** Puiston laatikoita: Lanttulaatikko VEG Porkkanalaatikko VEG JÄLKIRUOKANA Valikoima paikallisia juustoja, hilloja sekä pähkinöitä Konvehteja, marmeladeja, joulutorttuja, pipareita Kahvia tai teetä VEGAANINEN JOULULOUNAS: Muu Roast beef Puiston falafelit, punajuurihummusta ja granaattiomenaa Vihersalaattia ja glögivinegrettiä Seitankinkkua Porkkanalaatikko Lanttulaatikko Jälkiruokapöydästä Joulutorttu",
-              "diets": [],
-              "price": "54,00 €"
-            },
-            {
-              "name": "Sokerisuolattua lohta ja piparjuurikreemiä",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Sinappisilliä",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Fenkolisilakkaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Skagen",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Tilli-perunaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Mätimoussea",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Punajuuricarpacciota, vuohenjuustoa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Porkkana-mustajuuriterriini",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Savustettua kalkkunaa ja punaviinihilloketta",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Paahtopaistia ja mustapippurikreemiä",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Lihahyytelöä ja herukkaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Suolasienisalaattia",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Mummon salaattia",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston omaa Italiansalaattia,",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Rosollia & rosollikermaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Lämminsavustettua lohta",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Appelsiini -hollandaise",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston sinapilla hunnutettua kinkkua",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston jaloviinasinappia",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Imellettyä perunalaatikkoa",
-              "diets": [
-                "L"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Kukkakaaligratiinia",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puisto Bakeryn leipää & paahdettua voita",
-              "diets": [
-                "L"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Maustekakkua",
-              "diets": [
-                "L"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Piparkakkupannacottaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Suklaakakkua",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Skågen",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Mätimousse",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Suolasienisalaatti",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Punakaali-appelsiinisalaatti",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston oma italiansalaatti",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Rosollia ja rosollikermaa",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Hölskykurkkua",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Luumu-aprikoosichutney",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Friteerattua kuningasvinokas",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Kukkakaaligratiini",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Piparkakkupannacotta",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-08",
-          "items": [
-            {
-              "name": "Kermainen lohikeitto (Tarjolla kahvilassa klo 11-15) — Keittolounas sisältää Puisto kahvilan perinteisen kermaisen lohikeiton lisäksi Puiston leipureiden aamulla leipomaa leipää ja raikkaita salaatteja kahvilan salaattipöydästä!",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "13,50 €"
-            },
-            {
-              "name": "Joululounas — *** Puiston falafelit, punajuurihummusta ja granaattiomenaa VEG Vihersalaattia ja glögivinegrettiä VEG *** *** Punakaali-appelsiinisalaatti VEG,G Hölskykurkkua VEG,G *** Seitankinkkua VEG, luumu-aprikoosichutney VEG *** Puiston laatikoita: Lanttulaatikko VEG Porkkanalaatikko VEG JÄLKIRUOKANA Valikoima paikallisia juustoja, hilloja sekä pähkinöitä Konvehteja, marmeladeja, joulutorttuja, pipareita Kahvia tai teetä VEGAANINEN JOULULOUNAS: Muu Roast beef Puiston falafelit, punajuurihummusta ja granaattiomenaa Vihersalaattia ja glögivinegrettiä Seitankinkkua Porkkanalaatikko Lanttulaatikko Jälkiruokapöydästä Joulutorttu",
-              "diets": [],
-              "price": "54,00 €"
-            },
-            {
-              "name": "Sokerisuolattua lohta ja piparjuurikreemiä",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Sinappisilliä",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Fenkolisilakkaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Skagen",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Tilli-perunaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Mätimoussea",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Punajuuricarpacciota, vuohenjuustoa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Porkkana-mustajuuriterriini",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Savustettua kalkkunaa ja punaviinihilloketta",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Paahtopaistia ja mustapippurikreemiä",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Lihahyytelöä ja herukkaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Suolasienisalaattia",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Mummon salaattia",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston omaa Italiansalaattia,",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Rosollia & rosollikermaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Lämminsavustettua lohta",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Appelsiini -hollandaise",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston sinapilla hunnutettua kinkkua",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston jaloviinasinappia",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Imellettyä perunalaatikkoa",
-              "diets": [
-                "L"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Kukkakaaligratiinia",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puisto Bakeryn leipää & paahdettua voita",
-              "diets": [
-                "L"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Maustekakkua",
-              "diets": [
-                "L"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Piparkakkupannacottaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Suklaakakkua",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Skågen",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Mätimousse",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Suolasienisalaatti",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Punakaali-appelsiinisalaatti",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston oma italiansalaatti",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Rosollia ja rosollikermaa",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Hölskykurkkua",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Luumu-aprikoosichutney",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Friteerattua kuningasvinokas",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Kukkakaaligratiini",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Piparkakkupannacotta",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-09",
-          "items": [
-            {
-              "name": "Kermainen lohikeitto (Tarjolla kahvilassa klo 11-15) — Keittolounas sisältää Puisto kahvilan perinteisen kermaisen lohikeiton lisäksi Puiston leipureiden aamulla leipomaa leipää ja raikkaita salaatteja kahvilan salaattipöydästä!",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "13,50 €"
-            },
-            {
-              "name": "Joululounas — *** Puiston falafelit, punajuurihummusta ja granaattiomenaa VEG Vihersalaattia ja glögivinegrettiä VEG *** *** Punakaali-appelsiinisalaatti VEG,G Hölskykurkkua VEG,G *** Seitankinkkua VEG, luumu-aprikoosichutney VEG *** Puiston laatikoita: Lanttulaatikko VEG Porkkanalaatikko VEG JÄLKIRUOKANA Valikoima paikallisia juustoja, hilloja sekä pähkinöitä Konvehteja, marmeladeja, joulutorttuja, pipareita Kahvia tai teetä VEGAANINEN JOULULOUNAS: Muu Roast beef Puiston falafelit, punajuurihummusta ja granaattiomenaa Vihersalaattia ja glögivinegrettiä Seitankinkkua Porkkanalaatikko Lanttulaatikko Jälkiruokapöydästä Joulutorttu",
-              "diets": [],
-              "price": "54,00 €"
-            },
-            {
-              "name": "Sokerisuolattua lohta ja piparjuurikreemiä",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Sinappisilliä",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Fenkolisilakkaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Skagen",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Tilli-perunaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Mätimoussea",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Punajuuricarpacciota, vuohenjuustoa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Porkkana-mustajuuriterriini",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Savustettua kalkkunaa ja punaviinihilloketta",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Paahtopaistia ja mustapippurikreemiä",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Lihahyytelöä ja herukkaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Suolasienisalaattia",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Mummon salaattia",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston omaa Italiansalaattia,",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Rosollia & rosollikermaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Lämminsavustettua lohta",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Appelsiini -hollandaise",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston sinapilla hunnutettua kinkkua",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston jaloviinasinappia",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Imellettyä perunalaatikkoa",
-              "diets": [
-                "L"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Kukkakaaligratiinia",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puisto Bakeryn leipää & paahdettua voita",
-              "diets": [
-                "L"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Maustekakkua",
-              "diets": [
-                "L"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Piparkakkupannacottaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Suklaakakkua",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Skågen",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Mätimousse",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Suolasienisalaatti",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Punakaali-appelsiinisalaatti",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston oma italiansalaatti",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Rosollia ja rosollikermaa",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Hölskykurkkua",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Luumu-aprikoosichutney",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Friteerattua kuningasvinokas",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Kukkakaaligratiini",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Piparkakkupannacotta",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-10",
-          "items": [
-            {
-              "name": "Kermainen lohikeitto (Tarjolla kahvilassa klo 11-15) — Keittolounas sisältää Puisto kahvilan perinteisen kermaisen lohikeiton lisäksi Puiston leipureiden aamulla leipomaa leipää ja raikkaita salaatteja kahvilan salaattipöydästä!",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "13,50 €"
-            },
-            {
-              "name": "Joululounas — *** Puiston falafelit, punajuurihummusta ja granaattiomenaa VEG Vihersalaattia ja glögivinegrettiä VEG *** *** Punakaali-appelsiinisalaatti VEG,G Hölskykurkkua VEG,G *** Seitankinkkua VEG, luumu-aprikoosichutney VEG *** Puiston laatikoita: Lanttulaatikko VEG Porkkanalaatikko VEG JÄLKIRUOKANA Valikoima paikallisia juustoja, hilloja sekä pähkinöitä Konvehteja, marmeladeja, joulutorttuja, pipareita Kahvia tai teetä VEGAANINEN JOULULOUNAS: Muu Roast beef Puiston falafelit, punajuurihummusta ja granaattiomenaa Vihersalaattia ja glögivinegrettiä Seitankinkkua Porkkanalaatikko Lanttulaatikko Jälkiruokapöydästä Joulutorttu",
-              "diets": [],
-              "price": "54,00 €"
-            },
-            {
-              "name": "Sokerisuolattua lohta ja piparjuurikreemiä",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Sinappisilliä",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Fenkolisilakkaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Skagen",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Tilli-perunaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Mätimoussea",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Punajuuricarpacciota, vuohenjuustoa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Porkkana-mustajuuriterriini",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Savustettua kalkkunaa ja punaviinihilloketta",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Paahtopaistia ja mustapippurikreemiä",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Lihahyytelöä ja herukkaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Suolasienisalaattia",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Mummon salaattia",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston omaa Italiansalaattia,",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Rosollia & rosollikermaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Lämminsavustettua lohta",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Appelsiini -hollandaise",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston sinapilla hunnutettua kinkkua",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston jaloviinasinappia",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Imellettyä perunalaatikkoa",
-              "diets": [
-                "L"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Kukkakaaligratiinia",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puisto Bakeryn leipää & paahdettua voita",
-              "diets": [
-                "L"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Maustekakkua",
-              "diets": [
-                "L"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Piparkakkupannacottaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Suklaakakkua",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Skågen",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Mätimousse",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Suolasienisalaatti",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Punakaali-appelsiinisalaatti",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston oma italiansalaatti",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Rosollia ja rosollikermaa",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Hölskykurkkua",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Luumu-aprikoosichutney",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Friteerattua kuningasvinokas",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Kukkakaaligratiini",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Piparkakkupannacotta",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-11",
-          "items": [
-            {
-              "name": "Kermainen lohikeitto (Tarjolla kahvilassa klo 11-15) — Keittolounas sisältää Puisto kahvilan perinteisen kermaisen lohikeiton lisäksi Puiston leipureiden aamulla leipomaa leipää ja raikkaita salaatteja kahvilan salaattipöydästä!",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "13,50 €"
-            },
-            {
-              "name": "Joululounas — *** Puiston falafelit, punajuurihummusta ja granaattiomenaa VEG Vihersalaattia ja glögivinegrettiä VEG *** *** Punakaali-appelsiinisalaatti VEG,G Hölskykurkkua VEG,G *** Seitankinkkua VEG, luumu-aprikoosichutney VEG *** Puiston laatikoita: Lanttulaatikko VEG Porkkanalaatikko VEG JÄLKIRUOKANA Valikoima paikallisia juustoja, hilloja sekä pähkinöitä Konvehteja, marmeladeja, joulutorttuja, pipareita Kahvia tai teetä VEGAANINEN JOULULOUNAS: Muu Roast beef Puiston falafelit, punajuurihummusta ja granaattiomenaa Vihersalaattia ja glögivinegrettiä Seitankinkkua Porkkanalaatikko Lanttulaatikko Jälkiruokapöydästä Joulutorttu",
-              "diets": [],
-              "price": "54,00 €"
-            },
-            {
-              "name": "Sokerisuolattua lohta ja piparjuurikreemiä",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Sinappisilliä",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Fenkolisilakkaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Skagen",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Tilli-perunaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Mätimoussea",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Punajuuricarpacciota, vuohenjuustoa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Porkkana-mustajuuriterriini",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Savustettua kalkkunaa ja punaviinihilloketta",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Paahtopaistia ja mustapippurikreemiä",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Lihahyytelöä ja herukkaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Suolasienisalaattia",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Mummon salaattia",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston omaa Italiansalaattia,",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Rosollia & rosollikermaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Lämminsavustettua lohta",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Appelsiini -hollandaise",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston sinapilla hunnutettua kinkkua",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston jaloviinasinappia",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Imellettyä perunalaatikkoa",
-              "diets": [
-                "L"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Kukkakaaligratiinia",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puisto Bakeryn leipää & paahdettua voita",
-              "diets": [
-                "L"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Maustekakkua",
-              "diets": [
-                "L"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Piparkakkupannacottaa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Suklaakakkua",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Skågen",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Mätimousse",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Suolasienisalaatti",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Punakaali-appelsiinisalaatti",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Puiston oma italiansalaatti",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Rosollia ja rosollikermaa",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Hölskykurkkua",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Luumu-aprikoosichutney",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Friteerattua kuningasvinokas",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Kukkakaaligratiini",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            },
-            {
-              "name": "Piparkakkupannacotta",
-              "diets": [
-                "G"
-              ],
-              "category": "Joululounas"
-            }
-          ]
-        },
         {
           "date": "2026-12-14",
           "items": [
@@ -5676,7 +3666,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-12T01:27:00.584Z",
+      "fetchedAt": "2026-12-14T20:50:27.927Z",
       "status": "ok",
       "distance": {
         "meters": 886,
@@ -5696,351 +3686,6 @@
         "lng": 23.7647589
       },
       "days": [
-        {
-          "date": "2026-12-07",
-          "items": [
-            {
-              "name": "Mustajuurikeitto — Sisältää päivänkeiton, sekä herkullisen ja monipuolisen salaattipöydän noutopöydästä.",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "14,00 €"
-            },
-            {
-              "name": "Tammerin Kellarin noutopöytälounas — Päivänkeitto ja runsas salaattipöytä",
-              "diets": [],
-              "price": "15,50 €"
-            },
-            {
-              "name": "Naudanlihapyörykät kermaisessa kastikkeessa",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Tammerin Kellarin noutopöytälounas"
-            },
-            {
-              "name": "Italialaiset yrtti-tomaattipyörykät ja yrttikreemi",
-              "diets": [
-                "VEG",
-                "G"
-              ],
-              "category": "Tammerin Kellarin noutopöytälounas"
-            },
-            {
-              "name": "Pilahviriisiä",
-              "diets": [
-                "VEG",
-                "G"
-              ],
-              "category": "Tammerin Kellarin noutopöytälounas"
-            },
-            {
-              "name": "Pariloitua lohta ja sitruunaista-hapankermakastiketta — Ranskalaisia perunoita ja kaudenkasviksia",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "26,00 €",
-              "category": "Tarjolla aina lounasaikoihin"
-            },
-            {
-              "name": "Porsaan lehtipihvi 200g ja kermaista pippurikastiketta — Ranskalaisia perunoita ja kauden kasviksia",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "24,00 €",
-              "category": "Tarjolla aina lounasaikoihin"
-            },
-            {
-              "name": "Kellarin Smashburger — Naudan täyslihapihvi 150g, cheddarjuustoa, confit-aiolia, rapeaa salaattia, tomaattia ja ranskalaiset perunat",
-              "diets": [
-                "L",
-                "G*"
-              ],
-              "price": "24,00 €",
-              "category": "Tarjolla aina lounasaikoihin"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-08",
-          "items": [
-            {
-              "name": "Mausteinen kurpitsakeitto — Sisältää päivänkeiton, sekä herkullisen ja monipuolisen salaattipöydän noutopöydästä.",
-              "diets": [
-                "G",
-                "VEG"
-              ],
-              "price": "14,00 €"
-            },
-            {
-              "name": "Tammerin Kellarin noutopöytälounas — Päivänkeitto ja runsas salaattipöytä",
-              "diets": [],
-              "price": "15,50 €"
-            },
-            {
-              "name": "Paistettua lohta ja beurre blanc -kastiketta",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Tammerin Kellarin noutopöytälounas"
-            },
-            {
-              "name": "Rapeat falafelpihvit ja srirachamajoneesia",
-              "diets": [
-                "VEG",
-                "G"
-              ],
-              "category": "Tammerin Kellarin noutopöytälounas"
-            },
-            {
-              "name": "Keitettyä satokauden perunaa",
-              "diets": [
-                "VEG",
-                "G"
-              ],
-              "category": "Tammerin Kellarin noutopöytälounas"
-            },
-            {
-              "name": "Pariloitua lohta ja sitruunaista-hapankermakastiketta — Ranskalaisia perunoita ja kaudenkasviksia",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "26,00 €",
-              "category": "Tarjolla aina lounasaikoihin"
-            },
-            {
-              "name": "Porsaan lehtipihvi 200g ja kermaista pippurikastiketta — Ranskalaisia perunoita ja kauden kasviksia",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "24,00 €",
-              "category": "Tarjolla aina lounasaikoihin"
-            },
-            {
-              "name": "Kellarin Smashburger — Naudan täyslihapihvi 150g, cheddarjuustoa, confit-aiolia, rapeaa salaattia, tomaattia ja ranskalaiset perunat",
-              "diets": [
-                "L",
-                "G*"
-              ],
-              "price": "24,00 €",
-              "category": "Tarjolla aina lounasaikoihin"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-09",
-          "items": [
-            {
-              "name": "Paahdettu porkkanakeitto — Sisältää päivänkeiton, sekä herkullisen ja monipuolisen salaattipöydän noutopöydästä.",
-              "diets": [
-                "G",
-                "VEG"
-              ],
-              "price": "14,00 €"
-            },
-            {
-              "name": "Tammerin Kellarin noutopöytälounas — Päivänkeitto ja runsas salaattipöytä",
-              "diets": [],
-              "price": "15,50 €"
-            },
-            {
-              "name": "Paahdettua kanaa ja rosmariinikastiketta",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Tammerin Kellarin noutopöytälounas"
-            },
-            {
-              "name": "Punajuuripyörykät ja chermoulamajoneesia",
-              "diets": [
-                "VEG",
-                "G"
-              ],
-              "category": "Tammerin Kellarin noutopöytälounas"
-            },
-            {
-              "name": "Kermaperunoita",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Tammerin Kellarin noutopöytälounas"
-            },
-            {
-              "name": "Pariloitua lohta ja sitruunaista-hapankermakastiketta — Ranskalaisia perunoita ja kaudenkasviksia",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "26,00 €",
-              "category": "Tarjolla aina lounasaikoihin"
-            },
-            {
-              "name": "Porsaan lehtipihvi 200g ja kermaista pippurikastiketta — Ranskalaisia perunoita ja kauden kasviksia",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "24,00 €",
-              "category": "Tarjolla aina lounasaikoihin"
-            },
-            {
-              "name": "Kellarin Smashburger — Naudan täyslihapihvi 150g, cheddarjuustoa, confit-aiolia, rapeaa salaattia, tomaattia ja ranskalaiset perunat",
-              "diets": [
-                "L",
-                "G*"
-              ],
-              "price": "24,00 €",
-              "category": "Tarjolla aina lounasaikoihin"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-10",
-          "items": [
-            {
-              "name": "Hotelli Tammerin lohikeitto — Sisältää päivänkeiton, sekä herkullisen ja monipuolisen salaattipöydän noutopöydästä.",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "14,00 €"
-            },
-            {
-              "name": "Tammerin Kellarin noutopöytälounas — Päivänkeitto ja runsas salaattipöytä",
-              "diets": [],
-              "price": "15,50 €"
-            },
-            {
-              "name": "Perinteinen karjalanpaisti",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Tammerin Kellarin noutopöytälounas"
-            },
-            {
-              "name": "Nyhtökasviswokkia ja sweet chili -kastiketta",
-              "diets": [
-                "VEG",
-                "G"
-              ],
-              "category": "Tammerin Kellarin noutopöytälounas"
-            },
-            {
-              "name": "Perunamuusia",
-              "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Tammerin Kellarin noutopöytälounas"
-            },
-            {
-              "name": "Pariloitua lohta ja sitruunaista-hapankermakastiketta — Ranskalaisia perunoita ja kaudenkasviksia",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "26,00 €",
-              "category": "Tarjolla aina lounasaikoihin"
-            },
-            {
-              "name": "Porsaan lehtipihvi 200g ja kermaista pippurikastiketta — Ranskalaisia perunoita ja kauden kasviksia",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "24,00 €",
-              "category": "Tarjolla aina lounasaikoihin"
-            },
-            {
-              "name": "Kellarin Smashburger — Naudan täyslihapihvi 150g, cheddarjuustoa, confit-aiolia, rapeaa salaattia, tomaattia ja ranskalaiset perunat",
-              "diets": [
-                "L",
-                "G*"
-              ],
-              "price": "24,00 €",
-              "category": "Tarjolla aina lounasaikoihin"
-            }
-          ]
-        },
-        {
-          "date": "2026-12-11",
-          "items": [
-            {
-              "name": "Tomaattikeitto — Sisältää päivänkeiton, sekä herkullisen ja monipuolisen salaattipöydän noutopöydästä.",
-              "diets": [
-                "G",
-                "VEG"
-              ],
-              "price": "14,00 €"
-            },
-            {
-              "name": "Tammerin Kellarin noutopöytälounas — Päivänkeitto ja runsas salaattipöytä",
-              "diets": [],
-              "price": "15,50 €"
-            },
-            {
-              "name": "Grillatut kanavartaat ja valkosipuliaiolia",
-              "diets": [
-                "M",
-                "G"
-              ],
-              "category": "Tammerin Kellarin noutopöytälounas"
-            },
-            {
-              "name": "Kasvis-kvinoapihvit ja valkosipuliaiolia",
-              "diets": [
-                "VEG",
-                "G"
-              ],
-              "category": "Tammerin Kellarin noutopöytälounas"
-            },
-            {
-              "name": "Lohkoperunoita",
-              "diets": [
-                "VEG",
-                "G"
-              ],
-              "category": "Tammerin Kellarin noutopöytälounas"
-            },
-            {
-              "name": "Pariloitua lohta ja sitruunaista-hapankermakastiketta — Ranskalaisia perunoita ja kaudenkasviksia",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "26,00 €",
-              "category": "Tarjolla aina lounasaikoihin"
-            },
-            {
-              "name": "Porsaan lehtipihvi 200g ja kermaista pippurikastiketta — Ranskalaisia perunoita ja kauden kasviksia",
-              "diets": [
-                "G",
-                "L"
-              ],
-              "price": "24,00 €",
-              "category": "Tarjolla aina lounasaikoihin"
-            },
-            {
-              "name": "Kellarin Smashburger — Naudan täyslihapihvi 150g, cheddarjuustoa, confit-aiolia, rapeaa salaattia, tomaattia ja ranskalaiset perunat",
-              "diets": [
-                "L",
-                "G*"
-              ],
-              "price": "24,00 €",
-              "category": "Tarjolla aina lounasaikoihin"
-            }
-          ]
-        },
         {
           "date": "2026-12-14",
           "items": [
@@ -6068,8 +3713,7 @@
             {
               "name": "Nyhtökasviswokkia teriyaki-kastikkeessa",
               "diets": [
-                "VEG",
-                "G"
+                "VEG"
               ],
               "category": "Tammerin Kellarin noutopöytälounas"
             },
@@ -6651,9 +4295,78 @@
               "category": "Tarjolla aina lounasaikoihin"
             }
           ]
+        },
+        {
+          "date": "2026-12-28",
+          "items": [
+            {
+              "name": "Mustajuurikeitto — Sisältää päivänkeiton, sekä herkullisen ja monipuolisen salaattipöydän noutopöydästä.",
+              "diets": [
+                "G",
+                "L"
+              ],
+              "price": "14,00 €"
+            },
+            {
+              "name": "Tammerin Kellarin noutopöytälounas — Päivänkeitto ja runsas salaattipöytä",
+              "diets": [],
+              "price": "15,50 €"
+            },
+            {
+              "name": "Naudanlihapyörykät kermaisessa kastikkeessa",
+              "diets": [
+                "L",
+                "G"
+              ],
+              "category": "Tammerin Kellarin noutopöytälounas"
+            },
+            {
+              "name": "Italialaiset yrtti-tomaattipyörykät ja yrttikreemi",
+              "diets": [
+                "VEG",
+                "G"
+              ],
+              "category": "Tammerin Kellarin noutopöytälounas"
+            },
+            {
+              "name": "Pilahviriisiä",
+              "diets": [
+                "VEG",
+                "G"
+              ],
+              "category": "Tammerin Kellarin noutopöytälounas"
+            },
+            {
+              "name": "Pariloitua lohta ja sitruunaista-hapankermakastiketta — Ranskalaisia perunoita ja kaudenkasviksia",
+              "diets": [
+                "G",
+                "L"
+              ],
+              "price": "26,00 €",
+              "category": "Tarjolla aina lounasaikoihin"
+            },
+            {
+              "name": "Porsaan lehtipihvi 200g ja kermaista pippurikastiketta — Ranskalaisia perunoita ja kauden kasviksia",
+              "diets": [
+                "G",
+                "L"
+              ],
+              "price": "24,00 €",
+              "category": "Tarjolla aina lounasaikoihin"
+            },
+            {
+              "name": "Kellarin Smashburger — Naudan täyslihapihvi 150g, cheddarjuustoa, confit-aiolia, rapeaa salaattia, tomaattia ja ranskalaiset perunat",
+              "diets": [
+                "L",
+                "G*"
+              ],
+              "price": "24,00 €",
+              "category": "Tarjolla aina lounasaikoihin"
+            }
+          ]
         }
       ],
-      "fetchedAt": "2026-12-12T01:27:00.747Z",
+      "fetchedAt": "2026-12-14T20:50:27.951Z",
       "status": "ok",
       "distance": {
         "meters": 649,
@@ -6674,24 +4387,24 @@
       },
       "days": [
         {
-          "date": "2026-12-07",
+          "date": "2026-12-14",
           "items": [
             {
-              "name": "Kampelafilettä ja ruskistettua tillivoita",
+              "name": "Kanaa ja paahdettua kukkakaalia rakuunakastikkeessa",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Rapeaa broilerin leikettä L,G ja limemajoneesia",
+              "name": "Paneroitu turskafile L ja Kaprismajonees",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Falafelpihvit Veg,G ja jogurttikastike",
+              "name": "Kurpitsa-vuohenjuustovuoka",
               "diets": [
                 "L",
                 "G"
@@ -6705,6 +4418,13 @@
               ]
             },
             {
+              "name": "Ranskanperunat",
+              "diets": [
+                "VEG",
+                "G"
+              ]
+            },
+            {
               "name": "Riisi",
               "diets": [
                 "VEG",
@@ -6712,21 +4432,72 @@
               ]
             },
             {
-              "name": "Ranskalaiset",
+              "name": "Herneitä tillivoissa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Vaihtuva valikoima jälkiruokia!",
+              "diets": []
+            }
+          ]
+        },
+        {
+          "date": "2026-12-15",
+          "items": [
+            {
+              "name": "Broileria ja cashew pähkinää tandoori kastikkeessa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Chili con carne naudan jauhelihasta",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Tuorejuustotäytteinen pinaatti-kasvispihvi L,G ja minttujogurtti",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Ståhlbergin lihapyörykät ja kermainen pippurikastike",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Yrttiriisi",
               "diets": [
                 "VEG",
                 "G"
               ]
             },
             {
-              "name": "Ruusukaalia yrttiöljyssä",
+              "name": "Keitetty peruna",
               "diets": [
                 "VEG",
                 "G"
               ]
             },
             {
-              "name": "Mustikkapiirakka L ja vaniljakastike",
+              "name": "Höyrytettyä parsakaalia",
+              "diets": [
+                "VEG",
+                "G"
+              ]
+            },
+            {
+              "name": "Omena-kaurapaistos L,G ja vaniljakastike",
               "diets": [
                 "L",
                 "G"
@@ -6735,26 +4506,25 @@
           ]
         },
         {
-          "date": "2026-12-08",
+          "date": "2026-12-16",
           "items": [
             {
-              "name": "Naudan rintaa Dijon-timjamikastikkeessa",
+              "name": "Teriyakihärkää",
+              "diets": [
+                "M"
+              ]
+            },
+            {
+              "name": "Kanaa BBQ-kastikkeessa",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Mureaa possua ja timjamikastiketta",
+              "name": "Halloum-kasvispaistos",
               "diets": [
                 "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Chili sin Carne",
-              "diets": [
-                "VEG",
                 "G"
               ]
             },
@@ -6766,28 +4536,27 @@
               ]
             },
             {
-              "name": "Riisi",
+              "name": "Paistettu nuudeli",
+              "diets": [
+                "VEG"
+              ]
+            },
+            {
+              "name": "Cajun maustetut perunat",
               "diets": [
                 "VEG",
                 "G"
               ]
             },
             {
-              "name": "Valkosipuliperunat",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Vihreitä papuja ja herneitä",
+              "name": "Grillikasvikset",
               "diets": [
                 "VEG",
                 "G"
               ]
             },
             {
-              "name": "Banoffee",
+              "name": "Mangorahka",
               "diets": [
                 "L",
                 "G"
@@ -6796,28 +4565,25 @@
           ]
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-17",
           "items": [
             {
-              "name": "Porsaanfileetä ruskistettua sipulia ja pekonia",
+              "name": "Paneroitu porsaanleike L ja aioli",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Broileria ja kirsikkatomaatti kastiketta",
+              "name": "Sitruunabroileria",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Vihreä thai-curry tofulla",
-              "diets": [
-                "VEG",
-                "G"
-              ]
+              "name": "Pastaa metsäsienikastikkeessa",
+              "diets": []
             },
             {
               "name": "Ståhlbergin lihapyörykät ja kermainen pippurikastike",
@@ -6827,14 +4593,14 @@
               ]
             },
             {
-              "name": "Paahdettua perunaa ja yrttivoita",
+              "name": "Kermaperunat",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Riisi",
+              "name": "Yrttiriisi",
               "diets": [
                 "VEG",
                 "G"
@@ -6848,7 +4614,7 @@
               ]
             },
             {
-              "name": "Marjarahka",
+              "name": "Kahvi-suklaamousse",
               "diets": [
                 "L",
                 "G"
@@ -6857,24 +4623,24 @@
           ]
         },
         {
-          "date": "2026-12-10",
+          "date": "2026-12-18",
           "items": [
             {
-              "name": "Tuunaa oma uuniperunasi",
+              "name": "Smetanalohta ja sitruunaa",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Täytteet: Tonnikalamajoneesi L,G Kinkku-Creme fraice L,G Tofuskågen",
+              "name": "Peposo - Pippurinen naudanlihapata Toscanasta",
               "diets": [
-                "VEG",
+                "L",
                 "G"
               ]
             },
             {
-              "name": "Kanaa ja currykastiketta",
+              "name": "Punajuuri-vuohenjuustovuoka",
               "diets": [
                 "L",
                 "G"
@@ -6888,55 +4654,113 @@
               ]
             },
             {
-              "name": "Riisi",
+              "name": "Keitetty peruna",
               "diets": [
                 "VEG",
                 "G"
               ]
             },
             {
-              "name": "Paistettua paprikaa ja sipulia",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Churrot ja suklaakastike",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "name": "Mangojogurtti",
+              "name": "Rakuunaporkkana",
               "diets": [
                 "L",
                 "G"
+              ]
+            },
+            {
+              "name": "Paahdettua kaalia ja sipulia",
+              "diets": [
+                "VEG",
+                "G"
+              ]
+            },
+            {
+              "name": "Porkkanakakku",
+              "diets": [
+                "L"
               ]
             }
           ]
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-19",
           "items": [
             {
-              "name": "Lohta valkoviinikastikkeessa",
+              "name": "Porsaan kylkeä vaahterasiirappi glaseerauksella",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Pastaa nduja-salami kastikkeessa",
+              "name": "Kanaa ja Aurajuustokastiketta",
               "diets": [
-                "L"
+                "L",
+                "G"
               ]
             },
             {
-              "name": "Mausteinen linssipata",
+              "name": "Kikherne-kookos curry",
               "diets": [
                 "VEG",
                 "G"
+              ]
+            },
+            {
+              "name": "Ståhlbergin lihapyörykät ja kermainen pippurikastike",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Yrttiriisi",
+              "diets": [
+                "VEG",
+                "G"
+              ]
+            },
+            {
+              "name": "Bataattilohkot",
+              "diets": [
+                "VEG",
+                "G"
+              ]
+            },
+            {
+              "name": "Paahdettua punajuurta ja rosmariinia",
+              "diets": [
+                "VEG",
+                "G"
+              ]
+            },
+            {
+              "name": "Viikonlopun jälkiruokabuffet!",
+              "diets": []
+            }
+          ]
+        },
+        {
+          "date": "2026-12-20",
+          "items": [
+            {
+              "name": "Lohta pinaattikastikkeessa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Possun ribsit BBQ-kastikkeessa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Kasvislasagne",
+              "diets": [
+                "L"
               ]
             },
             {
@@ -6954,418 +4778,27 @@
               ]
             },
             {
-              "name": "Yrttinen couscous",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "name": "Höyrytettyä kukkakaalia",
+              "name": "Lohkoperunat",
               "diets": [
                 "VEG",
                 "G"
               ]
             },
             {
-              "name": "Toscakakku",
+              "name": "Paahdettua paprikaa ja tuoreita yrttejä",
               "diets": [
-                "L"
+                "VEG",
+                "G"
               ]
-            }
-          ]
-        },
-        {
-          "date": "2026-12-12",
-          "items": [
+            },
             {
-              "name": "Joululounas 24,90€",
+              "name": "Viikonlopun jälkiruokabuffet!",
               "diets": []
-            },
-            {
-              "name": "Riisipuuro ja kanelivoi",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Sipulisilliä, sinappisilliä ja keitettyjä perunoita",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Graavilohta tilliöljyllä ja mallasleipää",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Kinkkua ja sinappikastiketta",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Vihersalaatti ja porkkanaraaste",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Paahdettua punajuurta kaneli-hunajalla",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Perunasalaatti ilmakuivatulla kinkulla ja rosmariinilla",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Sienisalaattia hapankermalla",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Perinteinen rosolli",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Makeita herneitä",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Mummonkurkkuja",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Marinoituja herkkusieniä",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Sellerisalaatti tuoreella omenalla",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Timjamiöljyssä marnoidut porkkanat",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Tuore kurkku ja tomaatti",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Tuoretta leipää ja levitteitä L, pyydetäessä",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Uunilohi ja piparjuurikastike",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Porsaan poskea ja appelsiinilla maustettu tumma kastike",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Punajuuri-Aurajuustovuoka",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Ståhlbergin lihapyörykät ja kermainen pippurikastike",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Perunalaatikko",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "name": "Porkkanalaatikko",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Lanttulaatikko",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Tuoreita hedelmiä",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Sinihomejuusto, Brie ja viikunahillo",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Joulutorttuja, piparkakkuja",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "name": "Appelsiinilla maustettu paahtovanukas",
-              "diets": [
-                "L",
-                "G"
-              ]
-            }
-          ]
-        },
-        {
-          "date": "2026-12-13",
-          "items": [
-            {
-              "name": "Joululounas 24,90€",
-              "diets": []
-            },
-            {
-              "name": "Riisipuuro ja kanelivoi",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Sipulisilliä, sinappisilliä ja keitettyjä perunoita",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Graavilohta tilliöljyllä ja mallasleipää",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Kinkkua ja sinappikastiketta",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Vihersalaatti ja porkkanaraaste",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Paahdettua punajuurta kaneli-hunajalla",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Perunasalaatti ilmakuivatulla kinkulla ja rosmariinilla",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Sienisalaattia hapankermalla",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Perinteinen rosolli",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Makeita herneitä",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Mummonkurkkuja",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Marinoituja herkkusieniä",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Sellerisalaatti tuoreella omenalla",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Timjamiöljyssä marnoidut porkkanat",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Tuore kurkku ja tomaatti",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Tuoretta leipää ja levitteitä L, pyydetäessä",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Uunilohi ja piparjuurikastike",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Porsaan poskea ja appelsiinilla maustettu tumma kastike",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Punajuuri-Aurajuustovuoka",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Ståhlbergin lihapyörykät ja kermainen pippurikastike",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Perunalaatikko",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "name": "Porkkanalaatikko",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Lanttulaatikko",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Tuoreita hedelmiä",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Sinihomejuusto, Brie ja viikunahillo",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Joulutorttuja, piparkakkuja",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "name": "Appelsiinilla maustettu paahtovanukas",
-              "diets": [
-                "L",
-                "G"
-              ]
             }
           ]
         }
       ],
-      "fetchedAt": "2026-12-12T01:27:01.189Z",
+      "fetchedAt": "2026-12-14T20:50:27.404Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -7386,18 +4819,18 @@
       },
       "days": [
         {
-          "date": "2026-12-07",
+          "date": "2026-12-14",
           "items": [
             {
-              "name": "Ylikypsää porsaan niskaaa chimichurri-kastiketta",
-              "diets": []
-            },
-            {
-              "name": "Broilerin fileetä vuohenjuusto-paprikakastikkeessa",
+              "name": "Broileria koskenlaskijakastikkeessa",
               "diets": [
-                "VL",
+                "L",
                 "G"
               ]
+            },
+            {
+              "name": "Perinteisiä kermassa haudutettuja kaalikääryleitä L, G sekä puolukkahilloa",
+              "diets": []
             },
             {
               "name": "Ståhlbergin lihapyöryköitä sekä pippurikermakastiketta",
@@ -7407,15 +4840,16 @@
               ]
             },
             {
-              "name": "Yrttiriisiä V sekä perunamuusia",
+              "name": "Riisiä V sekä perunamuusia",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Paahdettuja creme fraiche punajuuria V,",
+              "name": "Paahdettua kukkakaalta",
               "diets": [
+                "L",
                 "G"
               ]
             },
@@ -7427,55 +4861,14 @@
               ]
             },
             {
-              "name": "Ananas-tilli Rahka",
-              "diets": []
-            }
-          ]
-        },
-        {
-          "date": "2026-12-08",
-          "items": [
-            {
-              "name": "Paistettua lohta sekä timjami-hollandaisekastiketta",
-              "diets": [
-                "VL",
-                "G"
-              ]
-            },
-            {
-              "name": "Teriyakikanaa",
-              "diets": [
-                "M",
-                "G"
-              ]
-            },
-            {
-              "name": "Ståhlbergin lihapyöryköitä sekä pippurikermakastiketta",
-              "diets": [
-                "L",
-                "G",
-                "MU"
-              ]
-            },
-            {
-              "name": "Keitinperunaa L, G sekä basmatiriisiä V,",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Paahdettua kukka- ja parsakaalta",
+              "name": "Myskikurpitsakeittoa",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Kasvisruoka: Soijasuikaleita, teryaki kastikkeessa",
-              "diets": []
-            },
-            {
-              "name": "Appelsiini-mangokiisseli V, G ja keksejä",
+              "name": "Mansikkarahka ja pipareita",
               "diets": [
                 "L"
               ]
@@ -7483,21 +4876,10 @@
           ]
         },
         {
-          "date": "2026-12-09",
+          "date": "2026-12-15",
           "items": [
             {
-              "name": "Kotimaista kananpoikaa kermakastikkeessa",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Tapolan mustaamakkaraa M sekä puolukkahilloa",
-              "diets": []
-            },
-            {
-              "name": "Ståhlbergin lihapyöryköitä sekä pippurikermakastiketta",
+              "name": "Paistettua lohta ja sitruunasmetanaa",
               "diets": [
                 "L",
                 "G",
@@ -7505,53 +4887,17 @@
               ]
             },
             {
-              "name": "Riisiä V, G sekä perunamuusia",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Kauden kasviksia V,",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Kasvisruoka: Kukkakaalipihvejä ja paprikamajoneesia",
-              "diets": [
-                "L"
-              ]
-            },
-            {
-              "name": "Puolukka-vanilja rahkaa",
-              "diets": [
-                "L",
-                "G"
-              ]
-            }
-          ]
-        },
-        {
-          "date": "2026-12-10",
-          "items": [
-            {
-              "name": "Paahdettua kananpoikaa béarnaisekastikkeessa",
-              "diets": [
-                "VL",
-                "G"
-              ]
-            },
-            {
-              "name": "Kebabia",
+              "name": "Aasialaista karamellipossua – Hong chao rou",
               "diets": [
                 "M",
                 "G"
               ]
             },
             {
-              "name": "Feta-tsatsikia, valkosipulimajoneesia, marinoitua punasipulia sekä jalapenoja",
-              "diets": []
+              "name": "Chili-valkosipuli öljyssä paahdettua parsakaalta V,",
+              "diets": [
+                "G"
+              ]
             },
             {
               "name": "Ståhlbergin lihapyöryköitä sekä pippurikermakastiketta",
@@ -7562,26 +4908,28 @@
               ]
             },
             {
-              "name": "Sitruuna Riisiä V, G sekä Ranskalaisia V,",
+              "name": "Keitettyä perunaa V, G sekä Basmatiriisiä",
               "diets": [
+                "VEG",
                 "G"
               ]
             },
             {
-              "name": "Kauden kasviksia V,",
+              "name": "Kasvisruoka: Kasvispullat sitruunasmetanalla",
               "diets": [
+                "VL",
                 "G"
               ]
             },
             {
-              "name": "Kasvisruoka: Kasvispyöryköitä",
+              "name": "Tomatti-keittoa",
               "diets": [
                 "L",
-                "MU"
+                "G"
               ]
             },
             {
-              "name": "Omenainen \"Banoffee\"",
+              "name": "Appaelsiinikiisseliä ja kermavaahtoa",
               "diets": [
                 "L",
                 "G"
@@ -7590,19 +4938,18 @@
           ]
         },
         {
-          "date": "2026-12-11",
+          "date": "2026-12-16",
           "items": [
             {
-              "name": "Porsaan filettä BBQ-kastikkeella",
-              "diets": [
-                "L",
-                "G",
-                "MU"
-              ]
+              "name": "Sitruuna-timjamikanaa M, G,",
+              "diets": []
             },
             {
-              "name": "Kanaa Gordon Bleu",
-              "diets": []
+              "name": "Porsaan filettä ja metsäsienikastiketta",
+              "diets": [
+                "L",
+                "G"
+              ]
             },
             {
               "name": "Ståhlbergin lihapyöryköitä sekä pippurikermakastiketta",
@@ -7613,35 +4960,157 @@
               ]
             },
             {
-              "name": "Riisiä M, G sekä Yrtti-paahdettua perunaa V,",
+              "name": "Paahdettua perunaa V, G sekä yrttiriisiä V,",
               "diets": [
                 "G"
               ]
             },
             {
-              "name": "Punajuri-paistosta V,",
+              "name": "Välimeren uunikasviksia V,",
               "diets": [
                 "G"
               ]
             },
             {
-              "name": "Kasvisruoka: BBQ-soijasuikaleita",
+              "name": "Kasvisruoka: linssi-herkkusieni pastaa",
+              "diets": [
+                "L"
+              ]
+            },
+            {
+              "name": "Paahdettua parsakaalikeittoa",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Suklaakakkua ja kermavaahtoa",
+              "name": "Uuniomenarahka ja keksiä",
+              "diets": []
+            }
+          ]
+        },
+        {
+          "date": "2026-12-17",
+          "items": [
+            {
+              "name": "Kotimaista kananpoikaa siipikastikkeessa ja aurajuustomurua",
               "diets": [
-                "VL",
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Paneroituja porsaanleikkeitä M sekä ranch-dippiä",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Ståhlbergin lihapyöryköitä sekä pippurikermakastiketta",
+              "diets": [
+                "L",
+                "G",
+                "MU"
+              ]
+            },
+            {
+              "name": "Paistettuja kasviksia",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Riisiä V, G sekä lohkot V,",
+              "diets": [
+                "G"
+              ]
+            },
+            {
+              "name": "Kasvisruoka: Kasvispihvejä sekä remoulade-kastiketta",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Kermaista sienikeittoa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Suklaakakkua L, G ja kermavaahtoa",
+              "diets": [
+                "L"
+              ]
+            }
+          ]
+        },
+        {
+          "date": "2026-12-18",
+          "items": [
+            {
+              "name": "Lindströminpihvejä ja suolakurkkuja",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Kanaa kookos-curry kastikkeella",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Ståhlbergin lihapyöryköitä sekä pippurikermakastiketta",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Perunamuusia L, G sekä Basmatiriisiä V,",
+              "diets": [
+                "G"
+              ]
+            },
+            {
+              "name": "Rakuuna-porkkanoita V,",
+              "diets": [
+                "G"
+              ]
+            },
+            {
+              "name": "Kasvisruoka: Kikherne-curry",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Tomaatti-vuohenjuustokeittoa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Kuningatar rahkaa",
+              "diets": [
+                "L",
                 "G"
               ]
             }
           ]
         }
       ],
-      "fetchedAt": "2026-12-12T01:27:01.469Z",
+      "fetchedAt": "2026-12-14T20:50:28.281Z",
       "status": "ok",
       "distance": {
         "meters": 796,
@@ -7662,92 +5131,6 @@
       },
       "days": [
         {
-          "date": "2026-12-07",
-          "items": [
-            {
-              "name": "Kebab, pizza tai 12 kpl Hot Wings",
-              "diets": [],
-              "price": "12,50 €"
-            },
-            {
-              "name": "Grilliannokset",
-              "diets": [],
-              "price": "13,90 €"
-            }
-          ],
-          "note": "Lounaaseen sisältyy salaatti, jälkiruoka ja kahvi/tee sekä 0,33 l juoma (grilliannoksissa vesi). Normaalikokoiset annokset — ei rullaa eikä talon erikoista. Gluteeniton pizza +3 €."
-        },
-        {
-          "date": "2026-12-08",
-          "items": [
-            {
-              "name": "Kebab, pizza tai 12 kpl Hot Wings",
-              "diets": [],
-              "price": "12,50 €"
-            },
-            {
-              "name": "Grilliannokset",
-              "diets": [],
-              "price": "13,90 €"
-            },
-            {
-              "name": "Tiistaipita kebabilla, kanadönerillä tai falafelilla",
-              "diets": [],
-              "price": "6,90 €",
-              "category": "Tiistaitarjous"
-            }
-          ],
-          "note": "Lounaaseen sisältyy salaatti, jälkiruoka ja kahvi/tee sekä 0,33 l juoma (grilliannoksissa vesi). Normaalikokoiset annokset — ei rullaa eikä talon erikoista. Gluteeniton pizza +3 €."
-        },
-        {
-          "date": "2026-12-09",
-          "items": [
-            {
-              "name": "Kebab, pizza tai 12 kpl Hot Wings",
-              "diets": [],
-              "price": "12,50 €"
-            },
-            {
-              "name": "Grilliannokset",
-              "diets": [],
-              "price": "13,90 €"
-            }
-          ],
-          "note": "Lounaaseen sisältyy salaatti, jälkiruoka ja kahvi/tee sekä 0,33 l juoma (grilliannoksissa vesi). Normaalikokoiset annokset — ei rullaa eikä talon erikoista. Gluteeniton pizza +3 €."
-        },
-        {
-          "date": "2026-12-10",
-          "items": [
-            {
-              "name": "Kebab, pizza tai 12 kpl Hot Wings",
-              "diets": [],
-              "price": "12,50 €"
-            },
-            {
-              "name": "Grilliannokset",
-              "diets": [],
-              "price": "13,90 €"
-            }
-          ],
-          "note": "Lounaaseen sisältyy salaatti, jälkiruoka ja kahvi/tee sekä 0,33 l juoma (grilliannoksissa vesi). Normaalikokoiset annokset — ei rullaa eikä talon erikoista. Gluteeniton pizza +3 €."
-        },
-        {
-          "date": "2026-12-11",
-          "items": [
-            {
-              "name": "Kebab, pizza tai 12 kpl Hot Wings",
-              "diets": [],
-              "price": "12,50 €"
-            },
-            {
-              "name": "Grilliannokset",
-              "diets": [],
-              "price": "13,90 €"
-            }
-          ],
-          "note": "Lounaaseen sisältyy salaatti, jälkiruoka ja kahvi/tee sekä 0,33 l juoma (grilliannoksissa vesi). Normaalikokoiset annokset — ei rullaa eikä talon erikoista. Gluteeniton pizza +3 €."
-        },
-        {
           "date": "2026-12-14",
           "items": [
             {
@@ -7918,9 +5301,25 @@
             }
           ],
           "note": "Lounaaseen sisältyy salaatti, jälkiruoka ja kahvi/tee sekä 0,33 l juoma (grilliannoksissa vesi). Normaalikokoiset annokset — ei rullaa eikä talon erikoista. Gluteeniton pizza +3 €."
+        },
+        {
+          "date": "2026-12-28",
+          "items": [
+            {
+              "name": "Kebab, pizza tai 12 kpl Hot Wings",
+              "diets": [],
+              "price": "12,50 €"
+            },
+            {
+              "name": "Grilliannokset",
+              "diets": [],
+              "price": "13,90 €"
+            }
+          ],
+          "note": "Lounaaseen sisältyy salaatti, jälkiruoka ja kahvi/tee sekä 0,33 l juoma (grilliannoksissa vesi). Normaalikokoiset annokset — ei rullaa eikä talon erikoista. Gluteeniton pizza +3 €."
         }
       ],
-      "fetchedAt": "2026-12-12T01:27:01.763Z",
+      "fetchedAt": "2026-12-14T20:50:29.649Z",
       "status": "ok",
       "distance": {
         "meters": 1005,
@@ -7941,215 +5340,6 @@
       },
       "days": [
         {
-          "date": "2026-12-07",
-          "items": [
-            {
-              "name": "Butter tasty chicken — haudutettuja kanapaloja sipuli-, juusto-, voi- ja cashewkermakastikkeessa",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Veg korma — kasviksia ja tuorejuustoa cashew- ja kermakastikkeessa",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Tofu alu chana masala — kikherneitä, perunaa ja paistettua tofua masalakastikkeessa",
-              "diets": [
-                "L",
-                "G",
-                "VEG"
-              ]
-            },
-            {
-              "name": "Fish butter masala — pangasiusta cashew-, tomaatti-, voi- ja masalakermakastikkeessa",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Mix vegetable",
-              "diets": [
-                "L",
-                "G",
-                "VEG"
-              ]
-            }
-          ],
-          "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
-        },
-        {
-          "date": "2026-12-08",
-          "items": [
-            {
-              "name": "Butter chicken — tandoorissa grillattua kanaa tomaatti-, voi- ja cashewkermakastikkeessa",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Rara lamb — kanaa, lammasta ja paprikaa sipuli-, kerma- ja masalakastikkeessa",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Veg butter masala — paistettuja kasviksia ja tuorejuustoa voi- ja masalakastikkeessa",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Hariyali kofta — pinaatti-perunapyöryköitä curry- ja kookoskermakastikkeessa",
-              "diets": [
-                "L",
-                "G",
-                "VEG"
-              ]
-            },
-            {
-              "name": "Palak chana masala — kikherneitä ja pinaattia inkivääri- ja masalakastikkeessa",
-              "diets": [
-                "L",
-                "G",
-                "VEG"
-              ]
-            }
-          ],
-          "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
-        },
-        {
-          "date": "2026-12-09",
-          "items": [
-            {
-              "name": "Mango chicken — kanaa cashew-, juusto-, mango-, tomaatti- ja kermakastikkeessa",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Veg kofta — friteerattuja kasvispyöryköitä curry-, tomaatti- ja kookoskermakastikkeessa",
-              "diets": [
-                "L",
-                "G",
-                "VEG"
-              ]
-            },
-            {
-              "name": "Dal palak — papuja ja pinaattia kuminalla maustettuna masalakastikkeessa",
-              "diets": [
-                "L",
-                "G",
-                "VEG"
-              ]
-            },
-            {
-              "name": "Shahi paneer — tuorejuustoa cashew-, hunaja-, tomaatti-, voi- ja kermakastikkeessa",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Veg pakoda — friteerattuja kasviksia",
-              "diets": [
-                "L",
-                "G",
-                "VEG"
-              ]
-            }
-          ],
-          "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
-        },
-        {
-          "date": "2026-12-10",
-          "items": [
-            {
-              "name": "Garlic chicken — kanaa sipuli-, valkosipuli-, inkivääri- ja currykastikkeessa",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Chicken korma — kanaa tomaatti-, cashew-, kerma- ja currykastikkeessa",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Rajama masala — papuja tomaatti-, sipuli-, inkivääri- ja masalakastikkeessa",
-              "diets": [
-                "L",
-                "G",
-                "VEG"
-              ]
-            },
-            {
-              "name": "Tofu chili — friteerattua tofua paprika-, soija- ja chilikastikkeessa",
-              "diets": [
-                "L",
-                "G",
-                "VEG"
-              ]
-            },
-            {
-              "name": "Mix veg biryani — riisiä ja kauden kasviksia masalakastikkeessa",
-              "diets": [
-                "L",
-                "G",
-                "VEG"
-              ]
-            }
-          ],
-          "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
-        },
-        {
-          "date": "2026-12-11",
-          "items": [
-            {
-              "name": "Butter chicken — tandoorissa grillattua kanaa tomaatti-, voi- ja cashewkermakastikkeessa",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Lamb rogan — lammasta maustetussa sipuli-, valkosipuli-, korianteri- ja jogurttikastikkeessa",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Tofu coconut — tofua kookos- ja currykastikkeessa",
-              "diets": [
-                "L",
-                "G",
-                "VEG"
-              ]
-            },
-            {
-              "name": "Dal makhani — papuja korianterilla ja kuminalla maustettuna voi- ja kermakastikkeessa",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Jeera alu — paistettua perunaa ja kuminaa",
-              "diets": [
-                "L",
-                "G",
-                "VEG"
-              ]
-            }
-          ],
-          "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
-        },
-        {
           "date": "2026-12-14",
           "items": [
             {
@@ -8566,9 +5756,50 @@
             }
           ],
           "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
+        },
+        {
+          "date": "2026-12-28",
+          "items": [
+            {
+              "name": "Butter tasty chicken — haudutettuja kanapaloja sipuli-, juusto-, voi- ja cashewkermakastikkeessa",
+              "diets": [
+                "G"
+              ]
+            },
+            {
+              "name": "Veg korma — kasviksia ja tuorejuustoa cashew- ja kermakastikkeessa",
+              "diets": [
+                "G"
+              ]
+            },
+            {
+              "name": "Tofu alu chana masala — kikherneitä, perunaa ja paistettua tofua masalakastikkeessa",
+              "diets": [
+                "L",
+                "G",
+                "VEG"
+              ]
+            },
+            {
+              "name": "Fish butter masala — pangasiusta cashew-, tomaatti-, voi- ja masalakermakastikkeessa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Mix vegetable",
+              "diets": [
+                "L",
+                "G",
+                "VEG"
+              ]
+            }
+          ],
+          "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
         }
       ],
-      "fetchedAt": "2026-12-12T01:27:01.360Z",
+      "fetchedAt": "2026-12-14T20:50:28.696Z",
       "status": "ok",
       "distance": {
         "meters": 900,
@@ -8589,336 +5820,6 @@
       },
       "days": [
         {
-          "date": "2026-12-07",
-          "items": [
-            {
-              "name": "Tofu bowl — musta riisi, punakaali, marinoitu tofu, parsakaali, maapähkinävoikastike",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Halloumisalaatti — halloumi, mansikka, meloni, pikkelöity punasipuli, mustaherukkavinaigrette",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Buddha bowl — kvinoa, bataatti, kukkakaalipyree, punajuurihummus, avokado, Nirvana-kastike",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Lehtikaali-tofusalaatti — lehtikaali-pinaatti, limemajoneesi, Jalotofu, avokado, manteli",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Avokadopasta — avokado, chili, valkosipuli, basilikaöljy, parmesaani",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Chicken bowl — musta riisi, punakaali, marinoitu kana, parsakaali, maapähkinävoikastike",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Wasabi-lehtikaalibowl — musta riisi, marinoitu kana tai tofu, wasabimajoneesi, ponzu",
-              "diets": [
-                "VEG*",
-                "G"
-              ]
-            },
-            {
-              "name": "Lehtikaalibowl — lehtikaali, kvinoa, tomaatti, halloumi, uppomuna, manteli, jogurttikastike",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Nuudelisalaatti — lasinuudeli, porkkana, avokado, punakaali, parsakaali, maapähkinävoikastike",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            }
-          ],
-          "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
-        },
-        {
-          "date": "2026-12-08",
-          "items": [
-            {
-              "name": "Tofu bowl — musta riisi, punakaali, marinoitu tofu, parsakaali, maapähkinävoikastike",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Halloumisalaatti — halloumi, mansikka, meloni, pikkelöity punasipuli, mustaherukkavinaigrette",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Buddha bowl — kvinoa, bataatti, kukkakaalipyree, punajuurihummus, avokado, Nirvana-kastike",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Lehtikaali-tofusalaatti — lehtikaali-pinaatti, limemajoneesi, Jalotofu, avokado, manteli",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Avokadopasta — avokado, chili, valkosipuli, basilikaöljy, parmesaani",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Chicken bowl — musta riisi, punakaali, marinoitu kana, parsakaali, maapähkinävoikastike",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Wasabi-lehtikaalibowl — musta riisi, marinoitu kana tai tofu, wasabimajoneesi, ponzu",
-              "diets": [
-                "VEG*",
-                "G"
-              ]
-            },
-            {
-              "name": "Lehtikaalibowl — lehtikaali, kvinoa, tomaatti, halloumi, uppomuna, manteli, jogurttikastike",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Nuudelisalaatti — lasinuudeli, porkkana, avokado, punakaali, parsakaali, maapähkinävoikastike",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            }
-          ],
-          "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
-        },
-        {
-          "date": "2026-12-09",
-          "items": [
-            {
-              "name": "Tofu bowl — musta riisi, punakaali, marinoitu tofu, parsakaali, maapähkinävoikastike",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Halloumisalaatti — halloumi, mansikka, meloni, pikkelöity punasipuli, mustaherukkavinaigrette",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Buddha bowl — kvinoa, bataatti, kukkakaalipyree, punajuurihummus, avokado, Nirvana-kastike",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Lehtikaali-tofusalaatti — lehtikaali-pinaatti, limemajoneesi, Jalotofu, avokado, manteli",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Avokadopasta — avokado, chili, valkosipuli, basilikaöljy, parmesaani",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Chicken bowl — musta riisi, punakaali, marinoitu kana, parsakaali, maapähkinävoikastike",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Wasabi-lehtikaalibowl — musta riisi, marinoitu kana tai tofu, wasabimajoneesi, ponzu",
-              "diets": [
-                "VEG*",
-                "G"
-              ]
-            },
-            {
-              "name": "Lehtikaalibowl — lehtikaali, kvinoa, tomaatti, halloumi, uppomuna, manteli, jogurttikastike",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Nuudelisalaatti — lasinuudeli, porkkana, avokado, punakaali, parsakaali, maapähkinävoikastike",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            }
-          ],
-          "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
-        },
-        {
-          "date": "2026-12-10",
-          "items": [
-            {
-              "name": "Tofu bowl — musta riisi, punakaali, marinoitu tofu, parsakaali, maapähkinävoikastike",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Halloumisalaatti — halloumi, mansikka, meloni, pikkelöity punasipuli, mustaherukkavinaigrette",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Buddha bowl — kvinoa, bataatti, kukkakaalipyree, punajuurihummus, avokado, Nirvana-kastike",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Lehtikaali-tofusalaatti — lehtikaali-pinaatti, limemajoneesi, Jalotofu, avokado, manteli",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Avokadopasta — avokado, chili, valkosipuli, basilikaöljy, parmesaani",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Chicken bowl — musta riisi, punakaali, marinoitu kana, parsakaali, maapähkinävoikastike",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Wasabi-lehtikaalibowl — musta riisi, marinoitu kana tai tofu, wasabimajoneesi, ponzu",
-              "diets": [
-                "VEG*",
-                "G"
-              ]
-            },
-            {
-              "name": "Lehtikaalibowl — lehtikaali, kvinoa, tomaatti, halloumi, uppomuna, manteli, jogurttikastike",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Nuudelisalaatti — lasinuudeli, porkkana, avokado, punakaali, parsakaali, maapähkinävoikastike",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            }
-          ],
-          "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
-        },
-        {
-          "date": "2026-12-11",
-          "items": [
-            {
-              "name": "Tofu bowl — musta riisi, punakaali, marinoitu tofu, parsakaali, maapähkinävoikastike",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Halloumisalaatti — halloumi, mansikka, meloni, pikkelöity punasipuli, mustaherukkavinaigrette",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Buddha bowl — kvinoa, bataatti, kukkakaalipyree, punajuurihummus, avokado, Nirvana-kastike",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Lehtikaali-tofusalaatti — lehtikaali-pinaatti, limemajoneesi, Jalotofu, avokado, manteli",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Avokadopasta — avokado, chili, valkosipuli, basilikaöljy, parmesaani",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            },
-            {
-              "name": "Chicken bowl — musta riisi, punakaali, marinoitu kana, parsakaali, maapähkinävoikastike",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Wasabi-lehtikaalibowl — musta riisi, marinoitu kana tai tofu, wasabimajoneesi, ponzu",
-              "diets": [
-                "VEG*",
-                "G"
-              ]
-            },
-            {
-              "name": "Lehtikaalibowl — lehtikaali, kvinoa, tomaatti, halloumi, uppomuna, manteli, jogurttikastike",
-              "diets": [
-                "G"
-              ]
-            },
-            {
-              "name": "Nuudelisalaatti — lasinuudeli, porkkana, avokado, punakaali, parsakaali, maapähkinävoikastike",
-              "diets": [
-                "VEG",
-                "G"
-              ]
-            }
-          ],
-          "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
-        },
-        {
           "date": "2026-12-14",
           "items": [
             {
@@ -9577,9 +6478,75 @@
             }
           ],
           "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
+        },
+        {
+          "date": "2026-12-28",
+          "items": [
+            {
+              "name": "Tofu bowl — musta riisi, punakaali, marinoitu tofu, parsakaali, maapähkinävoikastike",
+              "diets": [
+                "VEG",
+                "G"
+              ]
+            },
+            {
+              "name": "Halloumisalaatti — halloumi, mansikka, meloni, pikkelöity punasipuli, mustaherukkavinaigrette",
+              "diets": [
+                "G"
+              ]
+            },
+            {
+              "name": "Buddha bowl — kvinoa, bataatti, kukkakaalipyree, punajuurihummus, avokado, Nirvana-kastike",
+              "diets": [
+                "VEG",
+                "G"
+              ]
+            },
+            {
+              "name": "Lehtikaali-tofusalaatti — lehtikaali-pinaatti, limemajoneesi, Jalotofu, avokado, manteli",
+              "diets": [
+                "VEG",
+                "G"
+              ]
+            },
+            {
+              "name": "Avokadopasta — avokado, chili, valkosipuli, basilikaöljy, parmesaani",
+              "diets": [
+                "VEG",
+                "G"
+              ]
+            },
+            {
+              "name": "Chicken bowl — musta riisi, punakaali, marinoitu kana, parsakaali, maapähkinävoikastike",
+              "diets": [
+                "G"
+              ]
+            },
+            {
+              "name": "Wasabi-lehtikaalibowl — musta riisi, marinoitu kana tai tofu, wasabimajoneesi, ponzu",
+              "diets": [
+                "VEG*",
+                "G"
+              ]
+            },
+            {
+              "name": "Lehtikaalibowl — lehtikaali, kvinoa, tomaatti, halloumi, uppomuna, manteli, jogurttikastike",
+              "diets": [
+                "G"
+              ]
+            },
+            {
+              "name": "Nuudelisalaatti — lasinuudeli, porkkana, avokado, punakaali, parsakaali, maapähkinävoikastike",
+              "diets": [
+                "VEG",
+                "G"
+              ]
+            }
+          ],
+          "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
         }
       ],
-      "fetchedAt": "2026-12-12T01:27:01.323Z",
+      "fetchedAt": "2026-12-14T20:50:28.054Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -9642,96 +6609,6 @@
       },
       "days": [
         {
-          "date": "2026-12-07",
-          "items": [
-            {
-              "name": "Thai-wokit",
-              "diets": [],
-              "price": "14,00 €",
-              "category": "Lounasannokset"
-            },
-            {
-              "name": "Salaatit",
-              "diets": [],
-              "price": "14,90 €",
-              "category": "Lounasannokset"
-            }
-          ],
-          "note": "Wokit ja salaatit tarjoillaan pöytiin lounashintaan. Tuplaliha +4,50 €."
-        },
-        {
-          "date": "2026-12-08",
-          "items": [
-            {
-              "name": "Thai-wokit",
-              "diets": [],
-              "price": "14,00 €",
-              "category": "Lounasannokset"
-            },
-            {
-              "name": "Salaatit",
-              "diets": [],
-              "price": "14,90 €",
-              "category": "Lounasannokset"
-            }
-          ],
-          "note": "Wokit ja salaatit tarjoillaan pöytiin lounashintaan. Tuplaliha +4,50 €."
-        },
-        {
-          "date": "2026-12-09",
-          "items": [
-            {
-              "name": "Thai-wokit",
-              "diets": [],
-              "price": "14,00 €",
-              "category": "Lounasannokset"
-            },
-            {
-              "name": "Salaatit",
-              "diets": [],
-              "price": "14,90 €",
-              "category": "Lounasannokset"
-            }
-          ],
-          "note": "Wokit ja salaatit tarjoillaan pöytiin lounashintaan. Tuplaliha +4,50 €."
-        },
-        {
-          "date": "2026-12-10",
-          "items": [
-            {
-              "name": "Thai-wokit",
-              "diets": [],
-              "price": "14,00 €",
-              "category": "Lounasannokset"
-            },
-            {
-              "name": "Salaatit",
-              "diets": [],
-              "price": "14,90 €",
-              "category": "Lounasannokset"
-            }
-          ],
-          "note": "Wokit ja salaatit tarjoillaan pöytiin lounashintaan. Tuplaliha +4,50 €."
-        },
-        {
-          "date": "2026-12-11",
-          "items": [
-            {
-              "name": "Thai-wokit",
-              "diets": [],
-              "price": "14,00 €",
-              "category": "Lounasannokset"
-            },
-            {
-              "name": "Salaatit",
-              "diets": [],
-              "price": "14,90 €",
-              "category": "Lounasannokset"
-            }
-          ],
-          "note": "Wokit ja salaatit tarjoillaan pöytiin lounashintaan. Tuplaliha +4,50 €."
-        },
-        {
           "date": "2026-12-14",
           "items": [
             {
@@ -9910,9 +6787,27 @@
             }
           ],
           "note": "Wokit ja salaatit tarjoillaan pöytiin lounashintaan. Tuplaliha +4,50 €."
+        },
+        {
+          "date": "2026-12-28",
+          "items": [
+            {
+              "name": "Thai-wokit",
+              "diets": [],
+              "price": "14,00 €",
+              "category": "Lounasannokset"
+            },
+            {
+              "name": "Salaatit",
+              "diets": [],
+              "price": "14,90 €",
+              "category": "Lounasannokset"
+            }
+          ],
+          "note": "Wokit ja salaatit tarjoillaan pöytiin lounashintaan. Tuplaliha +4,50 €."
         }
       ],
-      "fetchedAt": "2026-12-12T01:27:06.171Z",
+      "fetchedAt": "2026-12-14T20:50:34.377Z",
       "status": "ok",
       "distance": {
         "meters": 1116,
@@ -9933,66 +6828,6 @@
       },
       "days": [
         {
-          "date": "2026-12-07",
-          "items": [
-            {
-              "name": "Intialainen buffetlounas: runsaasti kana-, liha- ja kasvisruokia",
-              "diets": [],
-              "price": "14,00 €",
-              "category": "Buffet"
-            }
-          ],
-          "note": "Sisältää naan-leivän, riisin ja raita-kastikkeen. Lapset alle 10 v 9,00 €."
-        },
-        {
-          "date": "2026-12-08",
-          "items": [
-            {
-              "name": "Intialainen buffetlounas: runsaasti kana-, liha- ja kasvisruokia",
-              "diets": [],
-              "price": "14,00 €",
-              "category": "Buffet"
-            }
-          ],
-          "note": "Sisältää naan-leivän, riisin ja raita-kastikkeen. Lapset alle 10 v 9,00 €."
-        },
-        {
-          "date": "2026-12-09",
-          "items": [
-            {
-              "name": "Intialainen buffetlounas: runsaasti kana-, liha- ja kasvisruokia",
-              "diets": [],
-              "price": "14,00 €",
-              "category": "Buffet"
-            }
-          ],
-          "note": "Sisältää naan-leivän, riisin ja raita-kastikkeen. Lapset alle 10 v 9,00 €."
-        },
-        {
-          "date": "2026-12-10",
-          "items": [
-            {
-              "name": "Intialainen buffetlounas: runsaasti kana-, liha- ja kasvisruokia",
-              "diets": [],
-              "price": "14,00 €",
-              "category": "Buffet"
-            }
-          ],
-          "note": "Sisältää naan-leivän, riisin ja raita-kastikkeen. Lapset alle 10 v 9,00 €."
-        },
-        {
-          "date": "2026-12-11",
-          "items": [
-            {
-              "name": "Intialainen buffetlounas: runsaasti kana-, liha- ja kasvisruokia",
-              "diets": [],
-              "price": "14,00 €",
-              "category": "Buffet"
-            }
-          ],
-          "note": "Sisältää naan-leivän, riisin ja raita-kastikkeen. Lapset alle 10 v 9,00 €."
-        },
-        {
           "date": "2026-12-14",
           "items": [
             {
@@ -10111,9 +6946,21 @@
             }
           ],
           "note": "Sisältää naan-leivän, riisin ja raita-kastikkeen. Lapset alle 10 v 9,00 €."
+        },
+        {
+          "date": "2026-12-28",
+          "items": [
+            {
+              "name": "Intialainen buffetlounas: runsaasti kana-, liha- ja kasvisruokia",
+              "diets": [],
+              "price": "14,00 €",
+              "category": "Buffet"
+            }
+          ],
+          "note": "Sisältää naan-leivän, riisin ja raita-kastikkeen. Lapset alle 10 v 9,00 €."
         }
       ],
-      "fetchedAt": "2026-12-12T01:27:03.476Z",
+      "fetchedAt": "2026-12-14T20:50:31.542Z",
       "status": "ok",
       "distance": {
         "meters": 667,
