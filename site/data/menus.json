@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:20:59.414Z",
+  "generatedAt": "2026-12-16T03:41:10.504Z",
   "office": {
     "address": "Finlaysoninkuja 21 A",
     "lat": 61.5017294,
@@ -300,7 +300,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-16T00:20:54.330Z",
+      "fetchedAt": "2026-12-16T03:40:59.255Z",
       "status": "ok",
       "distance": {
         "meters": 740,
@@ -626,7 +626,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-16T00:20:54.431Z",
+      "fetchedAt": "2026-12-16T03:40:59.251Z",
       "status": "ok",
       "distance": {
         "meters": 606,
@@ -658,7 +658,7 @@
           "sourceUrl": "https://finlaysonmeetings.fi/wp-content/uploads/2026/07/NETTISIVUT_SALAATTIBUFFET_SYKSY2026-1024x1024.png"
         }
       ],
-      "fetchedAt": "2026-12-16T00:20:56.288Z",
+      "fetchedAt": "2026-12-16T03:41:01.512Z",
       "status": "ok",
       "distance": {
         "meters": 150,
@@ -945,7 +945,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-16T00:20:55.153Z",
+      "fetchedAt": "2026-12-16T03:41:00.237Z",
       "status": "ok",
       "distance": {
         "meters": 544,
@@ -1089,7 +1089,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-16T00:20:54.714Z",
+      "fetchedAt": "2026-12-16T03:40:59.804Z",
       "status": "ok",
       "distance": {
         "meters": 397,
@@ -2026,7 +2026,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-16T00:20:55.430Z",
+      "fetchedAt": "2026-12-16T03:41:00.437Z",
       "status": "ok",
       "distance": {
         "meters": 404,
@@ -3573,7 +3573,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-16T00:20:56.079Z",
+      "fetchedAt": "2026-12-16T03:41:01.748Z",
       "status": "ok",
       "distance": {
         "meters": 886,
@@ -4411,7 +4411,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-16T00:20:56.578Z",
+      "fetchedAt": "2026-12-16T03:41:02.032Z",
       "status": "ok",
       "distance": {
         "meters": 649,
@@ -4843,7 +4843,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-16T00:20:58.755Z",
+      "fetchedAt": "2026-12-16T03:41:01.741Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -5153,7 +5153,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-16T00:20:56.909Z",
+      "fetchedAt": "2026-12-16T03:41:02.530Z",
       "status": "ok",
       "distance": {
         "meters": 796,
@@ -5400,7 +5400,7 @@
           "note": "Lounaaseen sisältyy salaatti, jälkiruoka ja kahvi/tee sekä 0,33 l juoma (grilliannoksissa vesi). Normaalikokoiset annokset — ei rullaa eikä talon erikoista. Gluteeniton pizza +3 €."
         }
       ],
-      "fetchedAt": "2026-12-16T00:20:57.551Z",
+      "fetchedAt": "2026-12-16T03:41:04.077Z",
       "status": "ok",
       "distance": {
         "meters": 1005,
@@ -5963,7 +5963,7 @@
           "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
         }
       ],
-      "fetchedAt": "2026-12-16T00:20:57.204Z",
+      "fetchedAt": "2026-12-16T03:41:02.549Z",
       "status": "ok",
       "distance": {
         "meters": 900,
@@ -6842,7 +6842,7 @@
           "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
         }
       ],
-      "fetchedAt": "2026-12-16T00:20:57.030Z",
+      "fetchedAt": "2026-12-16T03:41:02.132Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -7139,7 +7139,7 @@
           "note": "Wokit ja salaatit tarjoillaan pöytiin lounashintaan. Tuplaliha +4,50 €."
         }
       ],
-      "fetchedAt": "2026-12-16T00:20:58.660Z",
+      "fetchedAt": "2026-12-16T03:41:10.504Z",
       "status": "ok",
       "distance": {
         "meters": 1116,
@@ -7316,7 +7316,7 @@
           "note": "Sisältää naan-leivän, riisin ja raita-kastikkeen. Lapset alle 10 v 9,00 €."
         }
       ],
-      "fetchedAt": "2026-12-16T00:20:59.414Z",
+      "fetchedAt": "2026-12-16T03:41:05.646Z",
       "status": "ok",
       "distance": {
         "meters": 667,
