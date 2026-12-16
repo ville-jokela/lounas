@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:41:10.504Z",
+  "generatedAt": "2026-12-16T15:23:02.054Z",
   "office": {
     "address": "Finlaysoninkuja 21 A",
     "lat": 61.5017294,
@@ -135,15 +135,16 @@
           "date": "2026-12-16",
           "items": [
             {
-              "name": "Chilissä ja valkosipulissa haudutettua naudanfileepataa, yrttiriisiä, karamellisoitua sipulia ja hapankermaa (sis. kalakastiketta)",
+              "name": "Chilissä ja valkosipulissa haudutettua naudanfileepataa, yrttiriisiä, karamellisoitua sipulia ja hapankermaa",
               "diets": [
                 "L",
                 "G"
               ],
+              "category": "Lämmin ruoka",
               "price": "14,00 €"
             },
             {
-              "name": "Paahdettua vuohenjuustoa, kevyesti savustettua punajuurta, rucolaa, paahdettua kurpitsansiementä ja timjamikastiketta",
+              "name": "Paahdettua vuohenjuustoa, kevyesti savustettua punajuurta, riisiä, rucolaa, paahdettua kurpitsansiementä ja timjamikastiketta",
               "diets": [
                 "VL",
                 "G"
@@ -161,7 +162,7 @@
               "price": "14,00 €"
             },
             {
-              "name": "Pihvi 150g kotimaisesta naudan ulkofileestä, tsatsikilla täytetty uuniperuna, kapris-oliivivoisulaa ja tummaa rosmariinikastiketta",
+              "name": "Pihvi 150g kotimaisesta naudan ulkofileestä, tsatsikilla täytetty uuniperuna ja tummaa rosmariinikastiketta",
               "diets": [
                 "L",
                 "G"
@@ -300,7 +301,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-16T03:40:59.255Z",
+      "fetchedAt": "2026-12-16T15:22:55.388Z",
       "status": "ok",
       "distance": {
         "meters": 740,
@@ -467,18 +468,18 @@
               ]
             },
             {
+              "name": "Lihapullat makeassa sinappikermakastikkeessa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
               "name": "Paahdettua perunaa",
               "diets": [
                 "M",
                 "G",
                 "Veg"
-              ]
-            },
-            {
-              "name": "Uunilohta ja hummeri hollandaise kastiketta",
-              "diets": [
-                "L",
-                "G"
               ]
             },
             {
@@ -520,6 +521,13 @@
               ]
             },
             {
+              "name": "Paahdettu kanan reisileikettä ja tumma glögikastike",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
               "name": "Paahdettua puna-ahventa, kananmunakastiketta ja tilliä",
               "diets": [
                 "L",
@@ -535,13 +543,6 @@
             },
             {
               "name": "Bataattilaatikkoa",
-              "diets": [
-                "L",
-                "G"
-              ]
-            },
-            {
-              "name": "Lihapullat makeassa sinappikermakastikkeessa",
               "diets": [
                 "L",
                 "G"
@@ -581,14 +582,14 @@
               ]
             },
             {
-              "name": "Paahdettu kanan reisileikettä ja tumma glögikastike",
+              "name": "Valkosipuli kermaperunaa",
               "diets": [
                 "L",
                 "G"
               ]
             },
             {
-              "name": "Valkosipuli kermaperunaa",
+              "name": "Uunilohta ja hummeri hollandaise kastiketta",
               "diets": [
                 "L",
                 "G"
@@ -626,7 +627,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-16T03:40:59.251Z",
+      "fetchedAt": "2026-12-16T15:22:55.445Z",
       "status": "ok",
       "distance": {
         "meters": 606,
@@ -658,7 +659,7 @@
           "sourceUrl": "https://finlaysonmeetings.fi/wp-content/uploads/2026/07/NETTISIVUT_SALAATTIBUFFET_SYKSY2026-1024x1024.png"
         }
       ],
-      "fetchedAt": "2026-12-16T03:41:01.512Z",
+      "fetchedAt": "2026-12-16T15:22:57.442Z",
       "status": "ok",
       "distance": {
         "meters": 150,
@@ -945,7 +946,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-16T03:41:00.237Z",
+      "fetchedAt": "2026-12-16T15:22:56.390Z",
       "status": "ok",
       "distance": {
         "meters": 544,
@@ -1089,7 +1090,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-16T03:40:59.804Z",
+      "fetchedAt": "2026-12-16T15:22:56.523Z",
       "status": "ok",
       "distance": {
         "meters": 397,
@@ -1588,7 +1589,6 @@
             {
               "name": "Punajuuri-chavrepihvejä",
               "diets": [
-                "G",
                 "L",
                 "M",
                 "VEG"
@@ -2024,9 +2024,357 @@
               "category": "KAHVILASTA - Päivän pinsa"
             }
           ]
+        },
+        {
+          "date": "2026-12-21",
+          "items": [
+            {
+              "name": "MeatFree -pihvejä ja sipulikastiketta",
+              "diets": [
+                "L",
+                "M",
+                "VEG"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Keitettyjä perunoita",
+              "diets": [
+                "G",
+                "L",
+                "M",
+                "VEG"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Kalapyöryköitä hummerikastikkeessa",
+              "diets": [],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Possunpotkaa mustapippurikastikkeessa korealaisittain",
+              "diets": [
+                "L",
+                "M"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Basmatiriisiä",
+              "diets": [
+                "G",
+                "L",
+                "M",
+                "VEG"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Satokauden kasviksia",
+              "diets": [
+                "G",
+                "L",
+                "M",
+                "VEG"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Maapähkinämaustettua broileria - Chicken Satay",
+              "diets": [
+                "G",
+                "L",
+                "M"
+              ],
+              "price": "14,00 €",
+              "category": "So Fresh"
+            },
+            {
+              "name": "Marinoitua tofua",
+              "diets": [
+                "G",
+                "L",
+                "M",
+                "VEG"
+              ],
+              "price": "14,00 €",
+              "category": "So Fresh"
+            },
+            {
+              "name": "Suklaa-banaanimoussea",
+              "diets": [
+                "G",
+                "L"
+              ],
+              "price": "1,50 €",
+              "category": "So Sweet"
+            },
+            {
+              "name": "Vuohenjuusto-tomaattikeittoa",
+              "diets": [
+                "G",
+                "L"
+              ],
+              "price": "10,00 €",
+              "category": "KAHVILASTA - So Warm"
+            },
+            {
+              "name": "Päivän pinsa",
+              "diets": [],
+              "price": "5,90 € / 11,90 €",
+              "category": "KAHVILASTA - Päivän pinsa"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-22",
+          "items": [
+            {
+              "name": "Härkäpapu-kasviswokkia - Nuoc Cham",
+              "diets": [
+                "G",
+                "L",
+                "M",
+                "VEG"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Lempeän tulista kebabkastiketta",
+              "diets": [
+                "G",
+                "L",
+                "M"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Turkkilaista jogurttia",
+              "diets": [
+                "G",
+                "L"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Riisiä",
+              "diets": [
+                "G",
+                "L",
+                "M",
+                "VEG"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Rapeaa siemenpaneroitua kalaa",
+              "diets": [
+                "L",
+                "M"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Keitettyjä perunoita",
+              "diets": [
+                "G",
+                "L",
+                "M",
+                "VEG"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Tartarkastiketta",
+              "diets": [
+                "G",
+                "L",
+                "M"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Satokauden kasviksia",
+              "diets": [
+                "G",
+                "L",
+                "M",
+                "VEG"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Paahdettua halloumijuustoa",
+              "diets": [
+                "G"
+              ],
+              "price": "14,00 €",
+              "category": "So Fresh"
+            },
+            {
+              "name": "Pestolohta",
+              "diets": [
+                "G",
+                "L"
+              ],
+              "price": "14,00 €",
+              "category": "So Fresh"
+            },
+            {
+              "name": "Mustikkarahkaa ja keksejä",
+              "diets": [
+                "L"
+              ],
+              "price": "1,50 €",
+              "category": "So Sweet"
+            },
+            {
+              "name": "Paprikakeittoa paahdetusta paprikasta",
+              "diets": [
+                "G",
+                "L"
+              ],
+              "price": "10,00 €",
+              "category": "KAHVILASTA - So Warm"
+            },
+            {
+              "name": "Päivän pinsa",
+              "diets": [],
+              "price": "5,90 € / 11,90 €",
+              "category": "KAHVILASTA - Päivän pinsa"
+            }
+          ]
+        },
+        {
+          "date": "2026-12-23",
+          "items": [
+            {
+              "name": "Paistettua tofua ja srirachamajoneesia",
+              "diets": [
+                "L",
+                "M",
+                "VEG"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Riisiä ja kotimaista kauraa",
+              "diets": [
+                "G",
+                "L",
+                "M",
+                "VEG"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Aiolia",
+              "diets": [
+                "G",
+                "L",
+                "M"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Meidän keittiön jauhelihapihvejä",
+              "diets": [
+                "L",
+                "M"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Metsäsienikastiketta",
+              "diets": [
+                "G",
+                "L"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Paahdettuja perunoita",
+              "diets": [
+                "G",
+                "L",
+                "M",
+                "VEG"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Satokauden kasviksia",
+              "diets": [
+                "G",
+                "L",
+                "M",
+                "VEG"
+              ],
+              "price": "14,00 €",
+              "category": "So Good"
+            },
+            {
+              "name": "Dijonmarinoitua paahtopaistia",
+              "diets": [
+                "G",
+                "L",
+                "M"
+              ],
+              "price": "14,00 €",
+              "category": "So Fresh"
+            },
+            {
+              "name": "Vuohenjuustoa",
+              "diets": [
+                "G",
+                "VL"
+              ],
+              "price": "14,00 €",
+              "category": "So Fresh"
+            },
+            {
+              "name": "Omenapiirakkaa",
+              "diets": [
+                "L",
+                "M"
+              ],
+              "price": "1,50 €",
+              "category": "So Sweet"
+            },
+            {
+              "name": "Vaniljakastiketta",
+              "diets": [
+                "G",
+                "L"
+              ],
+              "price": "1,50 €",
+              "category": "So Sweet"
+            }
+          ]
         }
       ],
-      "fetchedAt": "2026-12-16T03:41:00.437Z",
+      "fetchedAt": "2026-12-16T15:22:56.798Z",
       "status": "ok",
       "distance": {
         "meters": 404,
@@ -3573,7 +3921,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-16T03:41:01.748Z",
+      "fetchedAt": "2026-12-16T15:22:57.506Z",
       "status": "ok",
       "distance": {
         "meters": 886,
@@ -4411,7 +4759,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-16T03:41:02.032Z",
+      "fetchedAt": "2026-12-16T15:22:57.769Z",
       "status": "ok",
       "distance": {
         "meters": 649,
@@ -4843,7 +5191,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-16T03:41:01.741Z",
+      "fetchedAt": "2026-12-16T15:22:57.811Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -5153,7 +5501,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-16T03:41:02.530Z",
+      "fetchedAt": "2026-12-16T15:22:58.418Z",
       "status": "ok",
       "distance": {
         "meters": 796,
@@ -5400,7 +5748,7 @@
           "note": "Lounaaseen sisältyy salaatti, jälkiruoka ja kahvi/tee sekä 0,33 l juoma (grilliannoksissa vesi). Normaalikokoiset annokset — ei rullaa eikä talon erikoista. Gluteeniton pizza +3 €."
         }
       ],
-      "fetchedAt": "2026-12-16T03:41:04.077Z",
+      "fetchedAt": "2026-12-16T15:22:58.906Z",
       "status": "ok",
       "distance": {
         "meters": 1005,
@@ -5963,7 +6311,7 @@
           "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
         }
       ],
-      "fetchedAt": "2026-12-16T03:41:02.549Z",
+      "fetchedAt": "2026-12-16T15:22:58.485Z",
       "status": "ok",
       "distance": {
         "meters": 900,
@@ -6842,7 +7190,7 @@
           "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
         }
       ],
-      "fetchedAt": "2026-12-16T03:41:02.132Z",
+      "fetchedAt": "2026-12-16T15:22:57.888Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -7139,7 +7487,7 @@
           "note": "Wokit ja salaatit tarjoillaan pöytiin lounashintaan. Tuplaliha +4,50 €."
         }
       ],
-      "fetchedAt": "2026-12-16T03:41:10.504Z",
+      "fetchedAt": "2026-12-16T15:22:59.829Z",
       "status": "ok",
       "distance": {
         "meters": 1116,
@@ -7316,7 +7664,7 @@
           "note": "Sisältää naan-leivän, riisin ja raita-kastikkeen. Lapset alle 10 v 9,00 €."
         }
       ],
-      "fetchedAt": "2026-12-16T03:41:05.646Z",
+      "fetchedAt": "2026-12-16T15:23:02.054Z",
       "status": "ok",
       "distance": {
         "meters": 667,
