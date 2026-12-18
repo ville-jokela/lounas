@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:01:28.454Z",
+  "generatedAt": "2026-12-18T10:31:39.730Z",
   "office": {
     "address": "Finlaysoninkuja 21 A",
     "lat": 61.5017294,
@@ -251,7 +251,8 @@
             {
               "name": "Grillipihvi porsaanulkofileestä, valkosipuli-persiljaranskalaisia, valkosipulivoita ja tummaa viherpippurikastiketta",
               "diets": [
-                "L"
+                "L",
+                "G"
               ],
               "category": "Lämmin ruoka",
               "price": "14,00 €"
@@ -260,8 +261,9 @@
               "name": "Aasialaista teriyakitofua, pannulla paistettua kasvisriisiä, appelsiini-seesamikastiketta ja aasialaista kaalisalaattia",
               "diets": [
                 "L",
-                "VEG*"
+                "VEG"
               ],
+              "category": "Kasvisannos",
               "price": "14,00 €"
             },
             {
@@ -274,7 +276,7 @@
               "price": "14,00 €"
             },
             {
-              "name": "Pihvi 150g kotimaisesta naudan ulkofileestä, valkosipuli-persiljaranskalaisia, gorgonzolavoita ja yrttistä perunakakkua",
+              "name": "Pihvi 150g kotimaisesta naudan ulkofileestä, valkosipuli-persiljaranskalaisia ja gorgonzolavoita",
               "diets": [
                 "L",
                 "G"
@@ -301,7 +303,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-17T15:01:20.465Z",
+      "fetchedAt": "2026-12-18T10:31:34.212Z",
       "status": "ok",
       "distance": {
         "meters": 740,
@@ -627,7 +629,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-17T15:01:20.528Z",
+      "fetchedAt": "2026-12-18T10:31:34.210Z",
       "status": "ok",
       "distance": {
         "meters": 606,
@@ -659,7 +661,7 @@
           "sourceUrl": "https://finlaysonmeetings.fi/wp-content/uploads/2026/07/NETTISIVUT_SALAATTIBUFFET_SYKSY2026-1024x1024.png"
         }
       ],
-      "fetchedAt": "2026-12-17T15:01:22.390Z",
+      "fetchedAt": "2026-12-18T10:31:36.449Z",
       "status": "ok",
       "distance": {
         "meters": 150,
@@ -946,7 +948,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-17T15:01:21.282Z",
+      "fetchedAt": "2026-12-18T10:31:35.313Z",
       "status": "ok",
       "distance": {
         "meters": 544,
@@ -966,47 +968,6 @@
         "lng": 23.7569553
       },
       "days": [
-        {
-          "date": "2026-12-17",
-          "items": [
-            {
-              "name": "COMBO-TARJOUS — Possun lehtipihvi pekoni-sipulikastike, ranskalaisilla ja salaatti. Annos sisältää hanalimun tai pienen hanaoluen (0,25l Karhu)",
-              "diets": [
-                "L"
-              ],
-              "price": "12,90 €"
-            },
-            {
-              "name": "MEKSIKOLOUNAS — Chili con Carne Burrito (L, PG) Tortillan sisällä maissiriisiä, Pico de Galloa, nachomurua ja lämmintä juustokastiketta. Päällä Fresh Mexican -kastiketta ja Salsa Rojaa.",
-              "diets": [],
-              "price": "13,70 €"
-            },
-            {
-              "name": "SAVUJUUSTO-PEKONIBURGER 10 € — (L, PG) Ranskalaiset +2 €, dippi +2 €.",
-              "diets": []
-            },
-            {
-              "name": "LOUNASBURGERIT 12,90 € / tupla — Kana / kasvis (PG)",
-              "diets": [],
-              "price": "15,40 €"
-            },
-            {
-              "name": "LOUNASBURGERIT 13,70 € / tupla — Juusto / pekoni / chili / valkosipuli (PG)",
-              "diets": [],
-              "price": "16,50 €"
-            },
-            {
-              "name": "PARILALOUNAS — Broilerin rintafilee / porsaan lehtipihvi (L, PG) Kermainen pippurikastike ja grillikasvikset.",
-              "diets": [],
-              "price": "14,90 €"
-            },
-            {
-              "name": "PANCHON POKE — Ylikypsä porsaankylki / paneroitu kana / chevre / lohi (+2,50 €) (L, PG) Salaattisekoitusta, yrttiöljyä, Pico de Galloa, maissiriisiä, kurkkua, marinoitua punasipulia, Chef’s Bbq, nachoja ja ruohosipulia.",
-              "diets": [],
-              "price": "14,50 €"
-            }
-          ]
-        },
         {
           "date": "2026-12-18",
           "items": [
@@ -1049,7 +1010,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-17T15:01:21.030Z",
+      "fetchedAt": "2026-12-18T10:31:34.530Z",
       "status": "ok",
       "distance": {
         "meters": 397,
@@ -1917,22 +1878,22 @@
               "category": "So Good"
             },
             {
-              "name": "Basilikalla ja hunajalla maustettua broileria",
-              "diets": [
-                "G",
-                "L",
-                "M"
-              ],
-              "price": "14,00 €",
-              "category": "So Fresh"
-            },
-            {
-              "name": "Sitruunalla maustettuja Gold&Green®-suikaleita",
+              "name": "Sitruunalla maustettua härkistä",
               "diets": [
                 "G",
                 "L",
                 "M",
                 "VEG"
+              ],
+              "price": "14,00 €",
+              "category": "So Fresh"
+            },
+            {
+              "name": "Basilikalla ja hunajalla maustettua broileria",
+              "diets": [
+                "G",
+                "L",
+                "M"
               ],
               "price": "14,00 €",
               "category": "So Fresh"
@@ -1946,7 +1907,7 @@
               "category": "Grillistä"
             },
             {
-              "name": "Ranskalaisia perunoita",
+              "name": "Bataattiranskalaisia",
               "diets": [
                 "G",
                 "L",
@@ -2332,7 +2293,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-17T15:01:22.636Z",
+      "fetchedAt": "2026-12-18T10:31:35.154Z",
       "status": "ok",
       "distance": {
         "meters": 404,
@@ -3879,7 +3840,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-17T15:01:22.424Z",
+      "fetchedAt": "2026-12-18T10:31:36.579Z",
       "status": "ok",
       "distance": {
         "meters": 886,
@@ -4238,10 +4199,10 @@
           "date": "2026-12-21",
           "items": [
             {
-              "name": "Bataattikeitto — Sisältää päivänkeiton, sekä herkullisen ja monipuolisen salaattipöydän noutopöydästä.",
+              "name": "Tomaattikeitto — Sisältää päivänkeiton, sekä herkullisen ja monipuolisen salaattipöydän noutopöydästä.",
               "diets": [
                 "G",
-                "L"
+                "VEG"
               ],
               "price": "14,00 €"
             },
@@ -4251,17 +4212,17 @@
               "price": "15,50 €"
             },
             {
-              "name": "Kievinkanaa ja tartarkastiketta",
+              "name": "Kirjolohi-katkarapuwok",
               "diets": [
-                "L",
+                "M",
                 "G"
               ],
               "category": "Tammerin Kellarin noutopöytälounas"
             },
             {
-              "name": "Rapea vegaaninen leike ja tartarkastiketta",
+              "name": "Kasvispihvejä",
               "diets": [
-                "VEG",
+                "L",
                 "G"
               ],
               "category": "Tammerin Kellarin noutopöytälounas"
@@ -4307,7 +4268,7 @@
           "date": "2026-12-22",
           "items": [
             {
-              "name": "Maa-artisokkakeitto — Sisältää päivänkeiton, sekä herkullisen ja monipuolisen salaattipöydän noutopöydästä.",
+              "name": "Paahdettu kukkakaalikeitto — Sisältää päivänkeiton, sekä herkullisen ja monipuolisen salaattipöydän noutopöydästä.",
               "diets": [
                 "G",
                 "L"
@@ -4315,30 +4276,13 @@
               "price": "14,00 €"
             },
             {
-              "name": "Tammerin Kellarin noutopöytälounas — Päivän keitto ja runsas salaattipöytä",
+              "name": "Tammerin Kellarin noutopöytälounas — Päivän keitto ja runsas salaattipöytä Paahdettua kanaa ja rosmariinikastiketta Paahdettua perunaa",
               "diets": [],
               "price": "15,50 €"
             },
             {
-              "name": "Pitkään haudutettua porsaanpotkaa ja viherpippurikastiketta",
+              "name": "Kasvispyöryköitä ja yrttikreemiä VE",
               "diets": [
-                "L",
-                "G"
-              ],
-              "category": "Tammerin Kellarin noutopöytälounas"
-            },
-            {
-              "name": "Italialaisia yrtti-tomaattipyöryköitä ja tomaattikastiketta",
-              "diets": [
-                "VEG",
-                "G"
-              ],
-              "category": "Tammerin Kellarin noutopöytälounas"
-            },
-            {
-              "name": "Paahdettuja juureksia",
-              "diets": [
-                "VEG",
                 "G"
               ],
               "category": "Tammerin Kellarin noutopöytälounas"
@@ -4389,7 +4333,7 @@
               "price": "15,50 €"
             },
             {
-              "name": "Paistettua lohta ja ruohosipuli-valkoviinikastiketta",
+              "name": "Perinteistä karjalanpaistia ja puolukkakompottia",
               "diets": [
                 "L",
                 "G"
@@ -4397,7 +4341,7 @@
               "category": "Tammerin Kellarin noutopöytälounas"
             },
             {
-              "name": "Punajuuripihvit ja yrttikreemiä",
+              "name": "Metsäsienikääryleitä ja puolukkakompottia",
               "diets": [
                 "VEG",
                 "G"
@@ -4405,9 +4349,8 @@
               "category": "Tammerin Kellarin noutopöytälounas"
             },
             {
-              "name": "Keitettyä satokauden perunaa",
+              "name": "Perunamuusia L",
               "diets": [
-                "VEG",
                 "G"
               ],
               "category": "Tammerin Kellarin noutopöytälounas"
@@ -4652,7 +4595,7 @@
           "date": "2026-12-31",
           "items": [
             {
-              "name": "Maa-artisokkakeitto — Sisältää päivänkeiton, sekä herkullisen ja monipuolisen salaattipöydän noutopöydästä.",
+              "name": "Paahdettu kukkakaalikeitto — Sisältää päivänkeiton, sekä herkullisen ja monipuolisen salaattipöydän noutopöydästä.",
               "diets": [
                 "G",
                 "L"
@@ -4718,7 +4661,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-17T15:01:22.624Z",
+      "fetchedAt": "2026-12-18T10:31:36.201Z",
       "status": "ok",
       "distance": {
         "meters": 649,
@@ -5150,7 +5093,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-17T15:01:23.337Z",
+      "fetchedAt": "2026-12-18T10:31:36.288Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -5460,7 +5403,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-17T15:01:23.385Z",
+      "fetchedAt": "2026-12-18T10:31:37.160Z",
       "status": "ok",
       "distance": {
         "meters": 796,
@@ -5721,9 +5664,25 @@
             }
           ],
           "note": "Lounaaseen sisältyy salaatti, jälkiruoka ja kahvi/tee sekä 0,33 l juoma (grilliannoksissa vesi). Normaalikokoiset annokset — ei rullaa eikä talon erikoista. Gluteeniton pizza +3 €."
+        },
+        {
+          "date": "2027-01-01",
+          "items": [
+            {
+              "name": "Kebab, pizza tai 12 kpl Hot Wings",
+              "diets": [],
+              "price": "12,50 €"
+            },
+            {
+              "name": "Grilliannokset",
+              "diets": [],
+              "price": "13,90 €"
+            }
+          ],
+          "note": "Lounaaseen sisältyy salaatti, jälkiruoka ja kahvi/tee sekä 0,33 l juoma (grilliannoksissa vesi). Normaalikokoiset annokset — ei rullaa eikä talon erikoista. Gluteeniton pizza +3 €."
         }
       ],
-      "fetchedAt": "2026-12-17T15:01:24.598Z",
+      "fetchedAt": "2026-12-18T10:31:38.612Z",
       "status": "ok",
       "distance": {
         "meters": 1005,
@@ -6327,9 +6286,51 @@
             }
           ],
           "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
+        },
+        {
+          "date": "2027-01-01",
+          "items": [
+            {
+              "name": "Butter chicken — tandoorissa grillattua kanaa tomaatti-, voi- ja cashewkermakastikkeessa",
+              "diets": [
+                "G"
+              ]
+            },
+            {
+              "name": "Lamb rogan — lammasta maustetussa sipuli-, valkosipuli-, korianteri- ja jogurttikastikkeessa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Tofu coconut — tofua kookos- ja currykastikkeessa",
+              "diets": [
+                "L",
+                "G",
+                "VEG"
+              ]
+            },
+            {
+              "name": "Dal makhani — papuja korianterilla ja kuminalla maustettuna voi- ja kermakastikkeessa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Jeera alu — paistettua perunaa ja kuminaa",
+              "diets": [
+                "L",
+                "G",
+                "VEG"
+              ]
+            }
+          ],
+          "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
         }
       ],
-      "fetchedAt": "2026-12-17T15:01:23.289Z",
+      "fetchedAt": "2026-12-18T10:31:37.370Z",
       "status": "ok",
       "distance": {
         "meters": 900,
@@ -7272,9 +7273,75 @@
             }
           ],
           "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
+        },
+        {
+          "date": "2027-01-01",
+          "items": [
+            {
+              "name": "Tofu bowl — musta riisi, punakaali, marinoitu tofu, parsakaali, maapähkinävoikastike",
+              "diets": [
+                "VEG",
+                "G"
+              ]
+            },
+            {
+              "name": "Halloumisalaatti — halloumi, mansikka, meloni, pikkelöity punasipuli, mustaherukkavinaigrette",
+              "diets": [
+                "G"
+              ]
+            },
+            {
+              "name": "Buddha bowl — kvinoa, bataatti, kukkakaalipyree, punajuurihummus, avokado, Nirvana-kastike",
+              "diets": [
+                "VEG",
+                "G"
+              ]
+            },
+            {
+              "name": "Lehtikaali-tofusalaatti — lehtikaali-pinaatti, limemajoneesi, Jalotofu, avokado, manteli",
+              "diets": [
+                "VEG",
+                "G"
+              ]
+            },
+            {
+              "name": "Avokadopasta — avokado, chili, valkosipuli, basilikaöljy, parmesaani",
+              "diets": [
+                "VEG",
+                "G"
+              ]
+            },
+            {
+              "name": "Chicken bowl — musta riisi, punakaali, marinoitu kana, parsakaali, maapähkinävoikastike",
+              "diets": [
+                "G"
+              ]
+            },
+            {
+              "name": "Wasabi-lehtikaalibowl — musta riisi, marinoitu kana tai tofu, wasabimajoneesi, ponzu",
+              "diets": [
+                "VEG*",
+                "G"
+              ]
+            },
+            {
+              "name": "Lehtikaalibowl — lehtikaali, kvinoa, tomaatti, halloumi, uppomuna, manteli, jogurttikastike",
+              "diets": [
+                "G"
+              ]
+            },
+            {
+              "name": "Nuudelisalaatti — lasinuudeli, porkkana, avokado, punakaali, parsakaali, maapähkinävoikastike",
+              "diets": [
+                "VEG",
+                "G"
+              ]
+            }
+          ],
+          "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
         }
       ],
-      "fetchedAt": "2026-12-17T15:01:23.496Z",
+      "fetchedAt": "2026-12-18T10:31:36.733Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -7587,9 +7654,27 @@
             }
           ],
           "note": "Wokit ja salaatit tarjoillaan pöytiin lounashintaan. Tuplaliha +4,50 €."
+        },
+        {
+          "date": "2027-01-01",
+          "items": [
+            {
+              "name": "Thai-wokit",
+              "diets": [],
+              "price": "14,00 €",
+              "category": "Lounasannokset"
+            },
+            {
+              "name": "Salaatit",
+              "diets": [],
+              "price": "14,90 €",
+              "category": "Lounasannokset"
+            }
+          ],
+          "note": "Wokit ja salaatit tarjoillaan pöytiin lounashintaan. Tuplaliha +4,50 €."
         }
       ],
-      "fetchedAt": "2026-12-17T15:01:28.454Z",
+      "fetchedAt": "2026-12-18T10:31:39.365Z",
       "status": "ok",
       "distance": {
         "meters": 1116,
@@ -7776,9 +7861,21 @@
             }
           ],
           "note": "Sisältää naan-leivän, riisin ja raita-kastikkeen. Lapset alle 10 v 9,00 €."
+        },
+        {
+          "date": "2027-01-01",
+          "items": [
+            {
+              "name": "Intialainen buffetlounas: runsaasti kana-, liha- ja kasvisruokia",
+              "diets": [],
+              "price": "14,00 €",
+              "category": "Buffet"
+            }
+          ],
+          "note": "Sisältää naan-leivän, riisin ja raita-kastikkeen. Lapset alle 10 v 9,00 €."
         }
       ],
-      "fetchedAt": "2026-12-17T15:01:25.762Z",
+      "fetchedAt": "2026-12-18T10:31:39.729Z",
       "status": "ok",
       "distance": {
         "meters": 667,
