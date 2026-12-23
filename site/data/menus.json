@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:27:44.629Z",
+  "generatedAt": "2026-12-23T15:45:17.661Z",
   "office": {
     "address": "Finlaysoninkuja 21 A",
     "lat": 61.5017294,
@@ -150,7 +150,7 @@
           "note": "Ravintolamme on tänään suljettu."
         }
       ],
-      "fetchedAt": "2026-12-23T11:27:40.541Z",
+      "fetchedAt": "2026-12-23T15:45:12.946Z",
       "status": "ok",
       "distance": {
         "meters": 740,
@@ -283,7 +283,7 @@
           "note": "Ravintolamme on tänään suljettu."
         }
       ],
-      "fetchedAt": "2026-12-23T11:27:40.538Z",
+      "fetchedAt": "2026-12-23T15:45:12.949Z",
       "status": "ok",
       "distance": {
         "meters": 606,
@@ -315,7 +315,7 @@
           "sourceUrl": "https://finlaysonmeetings.fi/wp-content/uploads/2026/07/NETTISIVUT_SALAATTIBUFFET_SYKSY2026-1024x1024.png"
         }
       ],
-      "fetchedAt": "2026-12-23T11:27:42.332Z",
+      "fetchedAt": "2026-12-23T15:45:15.172Z",
       "status": "ok",
       "distance": {
         "meters": 150,
@@ -460,7 +460,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-23T11:27:41.465Z",
+      "fetchedAt": "2026-12-23T15:45:14.072Z",
       "status": "ok",
       "distance": {
         "meters": 544,
@@ -581,7 +581,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-23T11:27:41.331Z",
+      "fetchedAt": "2026-12-23T15:45:13.486Z",
       "status": "ok",
       "distance": {
         "meters": 397,
@@ -1385,7 +1385,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-23T11:27:41.820Z",
+      "fetchedAt": "2026-12-23T15:45:14.389Z",
       "status": "ok",
       "distance": {
         "meters": 404,
@@ -1472,7 +1472,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-23T11:27:42.762Z",
+      "fetchedAt": "2026-12-23T15:45:14.990Z",
       "status": "ok",
       "distance": {
         "meters": 886,
@@ -2141,7 +2141,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-23T11:27:42.964Z",
+      "fetchedAt": "2026-12-23T15:45:16.875Z",
       "status": "ok",
       "distance": {
         "meters": 649,
@@ -2397,7 +2397,8 @@
         }
       ],
       "fetchedAt": "2026-12-23T11:27:42.539Z",
-      "status": "ok",
+      "status": "stale",
+      "error": "Päivälistoja ei löytynyt sivulta",
       "distance": {
         "meters": 769,
         "minutes": 10,
@@ -2609,7 +2610,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-23T11:27:43.035Z",
+      "fetchedAt": "2026-12-23T15:45:16.069Z",
       "status": "ok",
       "distance": {
         "meters": 796,
@@ -3404,7 +3405,7 @@
           "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
         }
       ],
-      "fetchedAt": "2026-12-23T11:27:43.309Z",
+      "fetchedAt": "2026-12-23T15:45:15.933Z",
       "status": "ok",
       "distance": {
         "meters": 900,
@@ -4283,7 +4284,7 @@
           "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
         }
       ],
-      "fetchedAt": "2026-12-23T11:27:43.269Z",
+      "fetchedAt": "2026-12-23T15:45:16.038Z",
       "status": "ok",
       "distance": {
         "meters": 769,
