@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T13:03:16.131Z",
+  "generatedAt": "2026-12-28T18:56:35.228Z",
   "office": {
     "address": "Finlaysoninkuja 21 A",
     "lat": 61.5017294,
@@ -266,7 +266,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-28T13:03:10.968Z",
+      "fetchedAt": "2026-12-28T18:56:26.342Z",
       "status": "ok",
       "distance": {
         "meters": 740,
@@ -314,7 +314,7 @@
           "sourceUrl": "https://finlaysonmeetings.fi/wp-content/uploads/2026/07/NETTISIVUT_SALAATTIBUFFET_SYKSY2026-1024x1024.png"
         }
       ],
-      "fetchedAt": "2026-12-28T13:03:12.286Z",
+      "fetchedAt": "2026-12-28T18:56:27.752Z",
       "status": "ok",
       "distance": {
         "meters": 150,
@@ -569,7 +569,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-28T13:03:11.698Z",
+      "fetchedAt": "2026-12-28T18:56:27.215Z",
       "status": "ok",
       "distance": {
         "meters": 544,
@@ -759,7 +759,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-28T13:03:11.542Z",
+      "fetchedAt": "2026-12-28T18:56:26.887Z",
       "status": "ok",
       "distance": {
         "meters": 397,
@@ -1212,7 +1212,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-28T13:03:11.962Z",
+      "fetchedAt": "2026-12-28T18:56:27.403Z",
       "status": "ok",
       "distance": {
         "meters": 404,
@@ -1412,7 +1412,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-28T13:03:13.145Z",
+      "fetchedAt": "2026-12-28T18:56:28.928Z",
       "status": "ok",
       "distance": {
         "meters": 886,
@@ -2123,7 +2123,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-28T13:03:13.141Z",
+      "fetchedAt": "2026-12-28T18:56:28.138Z",
       "status": "ok",
       "distance": {
         "meters": 649,
@@ -2509,7 +2509,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-28T13:03:14.566Z",
+      "fetchedAt": "2026-12-28T18:56:28.121Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -2792,7 +2792,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-28T13:03:13.121Z",
+      "fetchedAt": "2026-12-28T18:56:28.484Z",
       "status": "ok",
       "distance": {
         "meters": 796,
@@ -3001,7 +3001,7 @@
           "note": "Lounaaseen sisältyy salaatti, jälkiruoka ja kahvi/tee sekä 0,33 l juoma (grilliannoksissa vesi). Normaalikokoiset annokset — ei rullaa eikä talon erikoista. Gluteeniton pizza +3 €."
         }
       ],
-      "fetchedAt": "2026-12-28T13:03:14.200Z",
+      "fetchedAt": "2026-12-28T18:56:29.988Z",
       "status": "ok",
       "distance": {
         "meters": 1005,
@@ -3481,7 +3481,7 @@
           "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
         }
       ],
-      "fetchedAt": "2026-12-28T13:03:13.856Z",
+      "fetchedAt": "2026-12-28T18:56:28.859Z",
       "status": "ok",
       "distance": {
         "meters": 900,
@@ -4228,7 +4228,7 @@
           "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
         }
       ],
-      "fetchedAt": "2026-12-28T13:03:13.469Z",
+      "fetchedAt": "2026-12-28T18:56:28.761Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -4489,7 +4489,7 @@
           "note": "Wokit ja salaatit tarjoillaan pöytiin lounashintaan. Tuplaliha +4,50 €."
         }
       ],
-      "fetchedAt": "2026-12-28T13:03:15.763Z",
+      "fetchedAt": "2026-12-28T18:56:35.227Z",
       "status": "ok",
       "distance": {
         "meters": 1116,
@@ -4642,7 +4642,7 @@
           "note": "Sisältää naan-leivän, riisin ja raita-kastikkeen. Lapset alle 10 v 9,00 €."
         }
       ],
-      "fetchedAt": "2026-12-28T13:03:16.131Z",
+      "fetchedAt": "2026-12-28T18:56:30.853Z",
       "status": "ok",
       "distance": {
         "meters": 667,
