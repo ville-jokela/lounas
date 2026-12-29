@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T12:30:37.836Z",
+  "generatedAt": "2026-12-29T16:29:44.449Z",
   "office": {
     "address": "Finlaysoninkuja 21 A",
     "lat": 61.5017294,
@@ -266,7 +266,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-29T12:30:33.242Z",
+      "fetchedAt": "2026-12-29T16:29:40.493Z",
       "status": "ok",
       "distance": {
         "meters": 740,
@@ -314,7 +314,7 @@
           "sourceUrl": "https://finlaysonmeetings.fi/wp-content/uploads/2026/07/NETTISIVUT_SALAATTIBUFFET_SYKSY2026-1024x1024.png"
         }
       ],
-      "fetchedAt": "2026-12-29T12:30:34.391Z",
+      "fetchedAt": "2026-12-29T16:29:42.244Z",
       "status": "ok",
       "distance": {
         "meters": 150,
@@ -569,7 +569,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-29T12:30:34.022Z",
+      "fetchedAt": "2026-12-29T16:29:41.561Z",
       "status": "ok",
       "distance": {
         "meters": 544,
@@ -725,7 +725,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-29T12:30:33.621Z",
+      "fetchedAt": "2026-12-29T16:29:41.355Z",
       "status": "ok",
       "distance": {
         "meters": 397,
@@ -1186,7 +1186,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-29T12:30:34.084Z",
+      "fetchedAt": "2026-12-29T16:29:41.831Z",
       "status": "ok",
       "distance": {
         "meters": 404,
@@ -1454,7 +1454,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-29T12:30:35.236Z",
+      "fetchedAt": "2026-12-29T16:29:42.289Z",
       "status": "ok",
       "distance": {
         "meters": 886,
@@ -2242,7 +2242,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-29T12:30:35.494Z",
+      "fetchedAt": "2026-12-29T16:29:42.775Z",
       "status": "ok",
       "distance": {
         "meters": 649,
@@ -2628,7 +2628,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-29T12:30:34.947Z",
+      "fetchedAt": "2026-12-29T16:29:42.954Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -2911,7 +2911,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-29T12:30:35.077Z",
+      "fetchedAt": "2026-12-29T16:29:43.224Z",
       "status": "ok",
       "distance": {
         "meters": 796,
@@ -3143,7 +3143,8 @@
         }
       ],
       "fetchedAt": "2026-12-29T12:30:35.948Z",
-      "status": "ok",
+      "status": "stale",
+      "error": "Sivun sisältö on muuttunut, tarkista adapterin tiedot. Puuttuu: \"Ma-Pe 11.00 – 15.00\", \"12,50 €\", \"Grilliannokset lounashintaan 13,90 €\", \"TIISTAIPITA\"",
       "distance": {
         "meters": 1005,
         "minutes": 13,
@@ -3663,7 +3664,7 @@
           "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
         }
       ],
-      "fetchedAt": "2026-12-29T12:30:35.673Z",
+      "fetchedAt": "2026-12-29T16:29:43.481Z",
       "status": "ok",
       "distance": {
         "meters": 900,
@@ -4476,7 +4477,7 @@
           "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
         }
       ],
-      "fetchedAt": "2026-12-29T12:30:35.389Z",
+      "fetchedAt": "2026-12-29T16:29:43.067Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -4498,7 +4499,7 @@
       "days": [],
       "fetchedAt": "2026-09-01T13:28:17.052Z",
       "status": "error",
-      "error": "Sivun sisältö on muuttunut, tarkista adapterin tiedot. Puuttuu: \"13,70\"",
+      "error": "Sivun sisältö on muuttunut, tarkista adapterin tiedot. Puuttuu: \"Arkisin klo 11.00-15.00\", \"13,70\", \"Koskikatu 7\"",
       "distance": {
         "meters": 900,
         "minutes": 12,
@@ -4756,7 +4757,8 @@
         }
       ],
       "fetchedAt": "2026-12-29T12:30:36.820Z",
-      "status": "ok",
+      "status": "stale",
+      "error": "Sivun sisältö on muuttunut, tarkista adapterin tiedot. Puuttuu: \"Kaikki Thai-wokit\", \"Kaikki salaatit\", \"ma-pe 10.30-15\", \"14,90\"",
       "distance": {
         "meters": 1116,
         "minutes": 15,
@@ -4921,7 +4923,8 @@
         }
       ],
       "fetchedAt": "2026-12-29T12:30:37.835Z",
-      "status": "ok",
+      "status": "stale",
+      "error": "Sivun sisältö on muuttunut, tarkista adapterin tiedot. Puuttuu: \"buffetlounasta\", \"10.30-15\", \"14€\"",
       "distance": {
         "meters": 667,
         "minutes": 9,
