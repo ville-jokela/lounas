@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:18:02.075Z",
+  "generatedAt": "2026-12-31T16:19:25.728Z",
   "office": {
     "address": "Finlaysoninkuja 21 A",
     "lat": 61.5017294,
@@ -266,7 +266,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-31T12:17:55.935Z",
+      "fetchedAt": "2026-12-31T16:19:19.457Z",
       "status": "ok",
       "distance": {
         "meters": 740,
@@ -314,7 +314,7 @@
           "sourceUrl": "https://finlaysonmeetings.fi/wp-content/uploads/2026/07/NETTISIVUT_SALAATTIBUFFET_SYKSY2026-1024x1024.png"
         }
       ],
-      "fetchedAt": "2026-12-31T12:17:57.720Z",
+      "fetchedAt": "2026-12-31T16:19:21.062Z",
       "status": "ok",
       "distance": {
         "meters": 150,
@@ -333,10 +333,242 @@
         "lat": 61.5008409,
         "lng": 23.7585109
       },
-      "days": [],
-      "fetchedAt": "2026-12-04T05:11:56.614Z",
-      "status": "error",
-      "error": "Päiväotsikoita ei löytynyt lounaslistalta",
+      "days": [
+        {
+          "date": "2027-01-04",
+          "items": [
+            {
+              "name": "Lihapullia ruskealla sipulikastikkeella",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Broileria hunaja-kookoskastikkeella",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Lämpimiä kasviksia",
+              "diets": [
+                "L",
+                "M",
+                "G",
+                "VEG"
+              ]
+            },
+            {
+              "name": "Perunamuusia",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Riisiä",
+              "diets": [
+                "L",
+                "M",
+                "G",
+                "VEG"
+              ]
+            },
+            {
+              "name": "Tofua curry-kookoskastikkeessa",
+              "diets": [
+                "L",
+                "M",
+                "G",
+                "VEG"
+              ],
+              "category": "Kasvisvaihtoehto"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-05",
+          "items": [
+            {
+              "name": "Lohikeittoa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Aurajuustolohta",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Tapolan mustaamakkaraa",
+              "diets": [
+                "L",
+                "M"
+              ]
+            },
+            {
+              "name": "Paahdettuja juureksia",
+              "diets": [
+                "L",
+                "M",
+                "G",
+                "VEG"
+              ]
+            },
+            {
+              "name": "Keitettyjä perunoita",
+              "diets": [
+                "L",
+                "M",
+                "G",
+                "VEG"
+              ]
+            },
+            {
+              "name": "Perunamuusia",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Munakoiso-tomaattipaistosta",
+              "diets": [
+                "L",
+                "M",
+                "G",
+                "VEG"
+              ],
+              "category": "Kasvisvaihtoehto"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-06",
+          "items": []
+        },
+        {
+          "date": "2027-01-07",
+          "items": [
+            {
+              "name": "Pippurikanaa",
+              "diets": [
+                "L",
+                "G"
+              ]
+            },
+            {
+              "name": "Paistettuja makkaroita",
+              "diets": [
+                "L",
+                "M",
+                "G"
+              ]
+            },
+            {
+              "name": "Höyrytettyjä kasviksia",
+              "diets": [
+                "L",
+                "M",
+                "G",
+                "VEG"
+              ]
+            },
+            {
+              "name": "Lankkuperunoita",
+              "diets": [
+                "L",
+                "M",
+                "G",
+                "VEG"
+              ]
+            },
+            {
+              "name": "Timjamiriisiä",
+              "diets": [
+                "L",
+                "M",
+                "G",
+                "VEG"
+              ]
+            },
+            {
+              "name": "Kasviswokkia",
+              "diets": [
+                "L",
+                "M",
+                "G",
+                "VEG"
+              ],
+              "category": "Kasvisvaihtoehto"
+            }
+          ]
+        },
+        {
+          "date": "2027-01-08",
+          "items": [
+            {
+              "name": "Currywurstia",
+              "diets": [
+                "L",
+                "M",
+                "G"
+              ]
+            },
+            {
+              "name": "Jauhelihaburritoa",
+              "diets": [
+                "L"
+              ]
+            },
+            {
+              "name": "Rakuunaporkkanoita",
+              "diets": [
+                "L",
+                "M",
+                "G",
+                "VEG"
+              ]
+            },
+            {
+              "name": "Salsariisiä",
+              "diets": [
+                "L",
+                "M",
+                "G",
+                "VEG"
+              ]
+            },
+            {
+              "name": "Lohkoperunoita",
+              "diets": [
+                "L",
+                "M",
+                "G",
+                "VEG"
+              ]
+            },
+            {
+              "name": "Chili sin carnea soijarouheesta",
+              "diets": [
+                "L",
+                "M",
+                "G",
+                "VEG"
+              ],
+              "category": "Kasvisvaihtoehto"
+            }
+          ]
+        }
+      ],
+      "fetchedAt": "2026-12-31T16:19:21.512Z",
+      "status": "ok",
       "distance": {
         "meters": 326,
         "minutes": 4,
@@ -569,7 +801,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-31T12:17:56.834Z",
+      "fetchedAt": "2026-12-31T16:19:20.260Z",
       "status": "ok",
       "distance": {
         "meters": 544,
@@ -657,7 +889,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-31T12:17:56.600Z",
+      "fetchedAt": "2026-12-31T16:19:20.188Z",
       "status": "ok",
       "distance": {
         "meters": 397,
@@ -1573,7 +1805,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-31T12:17:57.325Z",
+      "fetchedAt": "2026-12-31T16:19:22.739Z",
       "status": "ok",
       "distance": {
         "meters": 404,
@@ -1959,7 +2191,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-31T12:17:58.050Z",
+      "fetchedAt": "2026-12-31T16:19:21.693Z",
       "status": "ok",
       "distance": {
         "meters": 886,
@@ -2892,7 +3124,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-31T12:17:58.138Z",
+      "fetchedAt": "2026-12-31T16:19:22.751Z",
       "status": "ok",
       "distance": {
         "meters": 649,
@@ -3278,7 +3510,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-31T12:17:58.558Z",
+      "fetchedAt": "2026-12-31T16:19:22.541Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -3561,7 +3793,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-31T12:17:58.691Z",
+      "fetchedAt": "2026-12-31T16:19:22.702Z",
       "status": "ok",
       "distance": {
         "meters": 796,
@@ -3824,7 +4056,7 @@
           "note": "Lounaaseen sisältyy salaatti, jälkiruoka ja kahvi/tee sekä 0,33 l juoma (grilliannoksissa vesi). Normaalikokoiset annokset — ei rullaa eikä talon erikoista. Gluteeniton pizza +3 €."
         }
       ],
-      "fetchedAt": "2026-12-31T12:18:00.096Z",
+      "fetchedAt": "2026-12-31T16:19:23.877Z",
       "status": "ok",
       "distance": {
         "meters": 1005,
@@ -4430,7 +4662,7 @@
           "note": "Annoksiin sisältyy basmatiriisi, naan-leipä, paistetut kasvikset, raita, papadum, salaattipöytä, mango lassi, kahvi ja nepalilainen tee."
         }
       ],
-      "fetchedAt": "2026-12-31T12:17:58.929Z",
+      "fetchedAt": "2026-12-31T16:19:23.423Z",
       "status": "ok",
       "distance": {
         "meters": 900,
@@ -5375,7 +5607,7 @@
           "note": "Sama lounaslista kaikissa Green Hippon ravintoloissa."
         }
       ],
-      "fetchedAt": "2026-12-31T12:17:58.624Z",
+      "fetchedAt": "2026-12-31T16:19:22.901Z",
       "status": "ok",
       "distance": {
         "meters": 769,
@@ -5690,7 +5922,7 @@
           "note": "Wokit ja salaatit tarjoillaan pöytiin lounashintaan. Tuplaliha +4,50 €."
         }
       ],
-      "fetchedAt": "2026-12-31T12:18:02.074Z",
+      "fetchedAt": "2026-12-31T16:19:25.019Z",
       "status": "ok",
       "distance": {
         "meters": 1116,
@@ -5879,7 +6111,7 @@
           "note": "Sisältää naan-leivän, riisin ja raita-kastikkeen. Lapset alle 10 v 9,00 €."
         }
       ],
-      "fetchedAt": "2026-12-31T12:18:01.318Z",
+      "fetchedAt": "2026-12-31T16:19:25.728Z",
       "status": "ok",
       "distance": {
         "meters": 667,
